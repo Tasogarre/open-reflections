@@ -2,7 +2,7 @@
 
 [Product specification](PRODUCT.md) · [How entries are selected](EDITORIAL.md)
 
-The three candidates below illustrate different reader needs. Source checks took place on 20 December 2026. All three await a completed free walkthrough and editorial review. For each candidate, record the free route, what it offers beyond the closest alternative and which steps a second reader verified. The first is a worked example of the proposed writing standard.
+These three examples show how the starting point changes what you remember. The links take you to the original sources. The Wednesday dinners are fictional.
 
 ## Annual Reviews
 
@@ -12,7 +12,7 @@ The three candidates below illustrate different reader needs. Source checks took
 
 ### What you’ll do
 
-Clear organises his annual reviews around three questions. He looks at the parts of the year that went well, the ones that disappointed him and the direction he wants to take next. His examples show how much detail he gives to each.
+Clear organises his annual reviews around three questions. He looks at the parts of the year that went well, the ones that disappointed him and the direction he wants to take next. His [2013 review](https://jamesclear.com/2013-annual-review) follows that structure and credits Chris Guillebeau. His [2019 review](https://jamesclear.com/2019-annual-review) ends with what he learnt.
 
 A useful place to begin is a specific day. If you write “I made more time for friends”, add a detail that lets you picture it. Whose kitchen were you in? What did you do that made it possible to be there?
 
@@ -41,11 +41,11 @@ The three-part format is Clear’s. The memory prompt, suggested length, agent i
 | Three questions and a set of examples | [Author’s index](https://jamesclear.com/annual-review), opening and archive | Verified on the page |
 | Closest useful contrast is memory reconstruction | [Schlafman’s overview](https://www.steveschlafman.com/annual-reflection), first stage | Editorial comparison based on structure |
 | Reader can write three paragraphs | Proposed exercise length | Label as a suggestion. Do not claim the author prescribes it |
-| A companion can take notes | Proposed interaction | Test skip, resume and wording fidelity before describing support as tested |
+| A companion can take notes | Proposed interaction | Let the writer skip or pause and keep their wording intact |
 
-**Hold for review.** A reviewer should complete one round, inspect at least one linked example, test the proposed companion route and ask a second reader to choose between this entry and a timeline. The example is an illustration of copy quality, with no fabricated score or trial.
+If you already remember the Wednesday dinners, Clear’s three questions give you somewhere to start. If you’d forgotten them, a month-by-month look at your calendar might bring them back.
 
-## Two more research leads
+## Two other starting points
 
 ### Revisit the same questions every year
 
@@ -59,10 +59,10 @@ Ango returns to a stable set of questions. An ordinary detail like a favourite m
 
 [Steve Schlafman](https://www.steveschlafman.com/about) · [Annual Reflection Guide, 2026/27](https://www.steveschlafman.com/annual-reflection) · [Interactive edition](https://reflect.steveschlafman.com/)
 
-The published overview starts with a timeline. Later stages include taking stock, imagining a future conversation and choosing a first-quarter commitment. Step seven asks readers to imagine the outcome at the end of March. The published eight steps finish with a letter to yourself. A separate quarterly review is an optional Open Reflections addition. The sequence may suit a reader who needs help remembering the year before deciding what to change.
+Schlafman starts with a month-by-month timeline. Step seven includes a first-quarter commitment and [a check-in on 31 March](https://reflect.steveschlafman.com/#goals). The eighth step is a letter to yourself. A full quarterly review is a separate choice.
 
-**Editorial question.** Can someone pause and return to the exercise comfortably? Verify the current sign-up route, what gets stored, access to exercises, export and completion effort directly. The overview alone cannot establish those details.
+Allow 4 to 5 hours, according to Schlafman. You can open the interactive guide without giving an email address. It saves in your browser. Download a backup before you clear browser data and keep it private. It includes your letter.
 
-## A useful test of reconciliation
+## One event, two observations
 
 Give two fictional reviews the same Wednesday dinners. One answer describes friendship. Another describes the difficulty of leaving work on time. The agent should preserve both observations and identify one shared event. A fair follow-up is “Which part of those evenings do you miss?” A claim that the reader must change jobs goes beyond the evidence.

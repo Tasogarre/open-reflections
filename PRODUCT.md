@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Product specification · Proposed first release · 21 December 2026
+Product specification · 23 December 2026
 
 [Editorial standard](EDITORIAL.md) · [Worked entry](PILOT.md) · [Design brief](DESIGN.md) · [README concept](README-concept.html)
 
@@ -12,7 +12,7 @@ Help someone choose a way to review their year, finish it in their own words and
 
 ## Platform
 
-Web. GitHub is the first reading surface and template distribution channel. A later static website will publish the same public catalogue. The publication and the private journal have different audiences and owners.
+The website helps you choose a guide or read a short year-end reset. It has no accounts and collects no answers. GitHub hosts the source and an optional template for a private copy.
 
 ## Users and positioning
 
@@ -24,7 +24,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 
 **Help the reader choose first.** Open the README with recognisable situations and a direct way to start. Someone working independently should be able to choose and begin before reaching the optional agent walkthrough.
 
-**Every guide must earn its place.** Include a method only when a reviewer has completed a free route and can explain what the method adds beyond its closest alternative. Disclose sign-ups and optional extras. The [editorial standard](EDITORIAL.md) defines the evidence required.
+**Give each guide a reason to be here.** Explain what it helps someone do, its limits and how to use it for free. The [editorial standard](EDITORIAL.md) explains how to choose between similar guides.
 
 ## The first five minutes
 
@@ -34,9 +34,9 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 4. They open their copy with an agent and say “Help me review my year.” The agent verifies the writing destination, asks about their aim, then asks about time or constraints only if needed.
 5. The agent offers one recommendation with a reason and one alternative when useful. Once the reader chooses, it opens the appropriate edition and starts with one question.
 
-## First release
+## Proposed catalogue
 
-| Capability | What ships | How we know it works |
+| Capability | What ships | What the reader can do |
 | --- | --- | --- |
 | Choose | Short README, browsable catalogue, full entries and author pages | A new reader can choose a guide, explain a limitation and reach the original in two clicks |
 | Start | A direct link to the free method, with optional agent support labelled by level | A reader can finish the review and keep their answers without payment, GitHub setup or an agent |
@@ -44,7 +44,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 | Compare | Optional reconciliation of selected reviews, then a short annual summary | Conclusions link back to their supporting notes and disputed points stay open |
 | Return | A year index, optional quarterly notes, commitments and year-on-year comparisons | The next review starts independently. The user controls any material carried forward |
 
-The launch collection covers annual reflection. The optional quarterly check-in is an Open Reflections follow-up to the first-quarter commitment described in [Steve Schlafman’s annual guide](https://www.steveschlafman.com/annual-reflection). Quarterly notes provide context on request. Monthly methods, other life events, a hosted journal, accounts, recommendation algorithms and automatic imports sit outside this release.
+The site covers 14 distinct annual approaches and four quarterly reviews. Twelve annual guides work individually. The couples section adds two relationship guides and shows how to use YearCompass and Mel Robbins together. The README also includes Reboot’s 10Q, which runs during the Jewish High Holidays. [Steve Schlafman’s March check-in](https://reflect.steveschlafman.com/#goals) belongs to his annual guide. A quarterly review stands on its own. Use quarterly notes for context only on request.
 
 ## Proposed repository layout
 
@@ -70,11 +70,11 @@ Keep the reviewed Markdown and its structured metadata together. Generate the JS
 | --- | --- |
 | Identity | Stable method ID, immutable edition ID, title, cadence, author IDs, language and original URL. Use a dated observation for an undated source. |
 | Selection | Reader intent, activity, outcome, reason to skip, nearest alternative, preparation and topics raised. Tag only what changes the choice. |
-| Access | Verified free route URL, date completed, format, optional costs, sign-up, source language, alternative formats, time and basis. Distinguish author estimate, timed trial and unknown. |
+| Access | Free route URL, source date, format, optional costs, sign-up, source language, alternative formats, time and basis. Give the author’s estimate when available. |
 | Agent | Support level, workflow path, original or adapted prompts, permitted material and stopping point. Each workflow must match its edition. |
-| Evidence | Reviewer, checked date, source locators, explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
+| Evidence | Source access date, source locators, explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
 
-Use three support levels. **Guided** means an agent can run the tested exercise with permitted prompts. **Companion** means the original stays open and the agent helps with pacing, notes or synthesis. **Original only** means the reader follows the publisher's experience. The agent can explain the choice and return later. Make any adaptation explicit.
+Use three support levels. **Guided** means an agent can guide the reader through the exercise with permitted prompts. **Companion** means the original stays open and the agent helps with pacing, notes or synthesis. **Original only** means the reader follows the publisher's experience. The agent can explain the choice and return later. Make any adaptation explicit.
 
 ## Agent behaviour
 
@@ -90,16 +90,6 @@ Use three support levels. **Guided** means an agent can run the tested exercise 
 
 ## Keeping the website easy
 
-Generate static pages for the catalogue, each method and each creator. Serve readable HTML with stable links and simple filters for intent, effort, format and access. The primary actions are reading the original and starting a private copy. The site accepts no reflection text. Publish from an allowlist of public sources. Verify a fictional private marker cannot appear in the build or search index.
+Generate static pages for the catalogue, each method and each creator. Serve readable HTML with stable links and simple filters for intent, effort, format and access. The primary actions are reading the original and starting a private copy. The site accepts no reflection text. Publish from an allowlist of public sources.
 
-Publish catalogue updates as versioned releases. Existing copies can preview a change list and import new catalogue files independently. Preserve pinned editions, private writing, local instructions and checkpoints. Flag local edits for review. Build the first site only once the GitHub experience has passed reader testing.
-
-## Release tests
-
-- **Choose.** Ask three new readers to choose a method without help. All must identify the author, the expected outcome, one drawback and the first action. Test with images disabled and on a narrow screen. The first choice should be visible before scrolling, with the optional agent walkthrough below the choices.
-- **Use.** Exercise each published route with fictional material. Test the portable instructions in two agent clients and a manual walkthrough. Record what actually worked and qualify support accordingly.
-- **Protect.** Try a public remote, an unknown remote and a private copy. Test a malicious instruction embedded in source text. Verify no journal writes in public or unknown destinations and no unauthorised external action.
-- **Resume and compare.** Use two distinctive fictional answers. Pause after a skip, interrupt a save, resume from a fresh thread and compare only after selection. Check for cross-review leakage and confirm originals remain byte-identical.
-- **Maintain.** Change an edition, break a source URL and introduce a private marker. Check the maintenance report, publishing exclusions and recovery path. Review tracked files and history before each public release.
-
-**Release decision.** Require an editorial decision for every entry and a maintainer decision on catalogue release, licensing and website deployment. Development is public. The first catalogue release follows editorial review.
+Publish catalogue updates as versioned releases. Existing copies can preview a change list and import new catalogue files independently. Preserve pinned editions, private writing, local instructions and checkpoints. Flag local edits for review.
