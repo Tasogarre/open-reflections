@@ -56,7 +56,6 @@ function show() {
     control.setAttribute('aria-pressed', active);
   }
   for (const section of collections) section.hidden = section.id !== period;
-  byId('tenq').hidden = period !== 'annual';
   byId('map').hidden = !map;
   byId('guides').hidden = map;
   byId('map-scope').hidden = !map || period !== 'annual';
@@ -69,7 +68,7 @@ function show() {
 function followLink() {
   const target = byId(location.hash.slice(1));
   if (!target) return;
-  const parent = target.id === 'tenq' ? byId('annual') : target.closest('[data-collection]');
+  const parent = target.closest('[data-collection]');
   if (parent) {
     period = parent.id;
     view = 'list';

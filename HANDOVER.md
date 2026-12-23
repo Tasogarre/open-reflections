@@ -4,7 +4,7 @@
 
 ## Current state
 
-Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The annual list and map each have two sets of six guides. Show 10Q separately with the date of the next round. Couples and quarterly reviews have their own views. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how we choose guides.
+Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The annual list and map each have two sets of six guides. Keep 10Q in the README until closer to the next round. Couples and quarterly reviews have their own views. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how we choose guides.
 
 | Read | Use it for |
 | --- | --- |

@@ -44,7 +44,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 | Compare | Optional reconciliation of selected reviews, then a short annual summary | Conclusions link back to their supporting notes and disputed points stay open |
 | Return | A year index, optional quarterly notes, commitments and year-on-year comparisons | The next review starts independently. The user controls any material carried forward |
 
-The site covers 15 distinct annual approaches and four quarterly reviews. Twelve annual guides work individually. The couples section adds two relationship guides and shows how to use YearCompass and Mel Robbins together. Reboot’s 10Q runs during the Jewish High Holidays. [Steve Schlafman’s March check-in](https://reflect.steveschlafman.com/#goals) belongs to his annual guide. A quarterly review stands on its own. Use quarterly notes for context only on request.
+The site covers 14 distinct annual approaches and four quarterly reviews. Twelve annual guides work individually. The couples section adds two relationship guides and shows how to use YearCompass and Mel Robbins together. The README also includes Reboot’s 10Q, which runs during the Jewish High Holidays. [Steve Schlafman’s March check-in](https://reflect.steveschlafman.com/#goals) belongs to his annual guide. A quarterly review stands on its own. Use quarterly notes for context only on request.
 
 ## Proposed repository layout
 

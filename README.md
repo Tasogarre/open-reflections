@@ -1,5 +1,7 @@
 ![Open Reflections](assets/open-reflections.svg)
 
+**[2026/27 edition](https://reflections.marcusbearden.com/)** · This collection includes new guides for 2026/27 and older ones you can use every year.
+
 **What would you like to take from this year?** If you’re unsure, start with [James Clear’s three questions](https://jamesclear.com/annual-review). If the year’s a blur, try [Steve Schlafman’s timeline](https://reflect.steveschlafman.com/). You can use each guide for free.
 
 [Compare the guides](https://reflections.marcusbearden.com/#annual) · [For couples](#for-couples) · [Year-end reset](https://reflections.marcusbearden.com/reset/) · [Worked example](PILOT.md#annual-reviews)
