@@ -34,13 +34,13 @@
 [YearCompass](https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf) · A few hours · PDF. Work through the year on paper. This 20-page booklet starts with your calendar and takes you from the moments that mattered to your plans for next year.
 
 <details>
-<summary>More · A change of mind or a lesson to share</summary>
-
-**Work out what changed your mind**<br>
-[Sahil Bloom](https://www.sahilbloom.com/newsletter/the-personal-annual-review) · 2 to 4 hours. Seven questions explore your beliefs, what gave you energy, what you held on to and the chances you didn’t take.
+<summary>More · Pick one lesson or explore a change of mind</summary>
 
 **Pick one lesson you’d pass on**<br>
 [Ali Abdaal](https://aliabdaal.com/newsletter/the-most-important-thing-i-do-each-year/) · Choose your questions. Choose from three opening questions and 18 more if you want them. I’d start with the one thing you learnt that a friend might find useful.
+
+**Work out what changed your mind**<br>
+[Sahil Bloom](https://www.sahilbloom.com/newsletter/the-personal-annual-review) · 2 to 4 hours. Seven questions explore your beliefs, what gave you energy, what you held on to and the chances you didn’t take.
 
 </details>
 
@@ -53,7 +53,7 @@
 [Chris Williamson](https://chriswillx.com/review/) · Free by email. Think about the moments you remember and where your time went. Williamson asks you to picture a good ordinary day, then work back to the habits that would make it possible. The template includes a question about sex.
 
 <details>
-<summary>More · Measurable goals or daily routines</summary>
+<summary>More · Track goals each quarter or rethink your routines</summary>
 
 **Set goals you can revisit each quarter**<br>
 [Chris Guillebeau](https://chrisguillebeau.com/how-to-conduct-your-own-annual-review) · Optional spreadsheet. Look back at what worked and what didn’t. Give each goal a measure and a next step. You can follow the article in your own notes and come back to your plan each quarter.
