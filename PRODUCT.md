@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Product specification · Proposed first release · 21 December 2026
+Product specification · 23 December 2026
 
 [Editorial standard](EDITORIAL.md) · [Worked entry](PILOT.md) · [Design brief](DESIGN.md) · [README concept](README-concept.html)
 
@@ -12,7 +12,7 @@ Help someone choose a way to review their year, finish it in their own words and
 
 ## Platform
 
-Web. GitHub is the first reading surface and template distribution channel. A later static website will publish the same public catalogue. The publication and the private journal have different audiences and owners.
+The website helps you choose a guide or read a short year-end reset. It has no accounts and collects no answers. GitHub hosts the source and an optional template for a private copy.
 
 ## Users and positioning
 
@@ -24,7 +24,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 
 **Help the reader choose first.** Open the README with recognisable situations and a direct way to start. Someone working independently should be able to choose and begin before reaching the optional agent walkthrough.
 
-**Every guide must earn its place.** Include a method only when a reviewer has completed a free route and can explain what the method adds beyond its closest alternative. Disclose sign-ups and optional extras. The [editorial standard](EDITORIAL.md) defines the evidence required.
+**Give each guide a reason to be here.** Explain what it helps someone do, its limits and how to use it for free. The [editorial standard](EDITORIAL.md) separates source listings from tested recommendations.
 
 ## The first five minutes
 
@@ -34,7 +34,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 4. They open their copy with an agent and say “Help me review my year.” The agent verifies the writing destination, asks about their aim, then asks about time or constraints only if needed.
 5. The agent offers one recommendation with a reason and one alternative when useful. Once the reader chooses, it opens the appropriate edition and starts with one question.
 
-## First release
+## Proposed tested catalogue
 
 | Capability | What ships | How we know it works |
 | --- | --- | --- |
@@ -44,7 +44,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 | Compare | Optional reconciliation of selected reviews, then a short annual summary | Conclusions link back to their supporting notes and disputed points stay open |
 | Return | A year index, optional quarterly notes, commitments and year-on-year comparisons | The next review starts independently. The user controls any material carried forward |
 
-The launch collection covers annual reflection. The optional quarterly check-in is an Open Reflections follow-up to the first-quarter commitment described in [Steve Schlafman’s annual guide](https://www.steveschlafman.com/annual-reflection). Quarterly notes provide context on request. Monthly methods, other life events, a hosted journal, accounts, recommendation algorithms and automatic imports sit outside this release.
+The site lists seven annual approaches and four quarterly ones. [Steve Schlafman’s March check-in](https://reflect.steveschlafman.com/#goals) belongs to his annual guide. A quarterly review stands on its own. Use quarterly notes for context only on request.
 
 ## Proposed repository layout
 
@@ -92,7 +92,7 @@ Use three support levels. **Guided** means an agent can run the tested exercise 
 
 Generate static pages for the catalogue, each method and each creator. Serve readable HTML with stable links and simple filters for intent, effort, format and access. The primary actions are reading the original and starting a private copy. The site accepts no reflection text. Publish from an allowlist of public sources. Verify a fictional private marker cannot appear in the build or search index.
 
-Publish catalogue updates as versioned releases. Existing copies can preview a change list and import new catalogue files independently. Preserve pinned editions, private writing, local instructions and checkpoints. Flag local edits for review. Build the first site only once the GitHub experience has passed reader testing.
+Publish catalogue updates as versioned releases. Existing copies can preview a change list and import new catalogue files independently. Preserve pinned editions, private writing, local instructions and checkpoints. Flag local edits for review. Test the private template separately from the public guide.
 
 ## Release tests
 

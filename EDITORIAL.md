@@ -4,20 +4,26 @@ A good entry lets a reader make a choice they could not make from the title alon
 
 [Product specification](PRODUCT.md) · [Worked entry and research notes](PILOT.md) · [README concept](README-concept.html)
 
-## Commission a gap, not a name
+## What a listing means
+
+The website and README are curated guides to original sources. Check that the full method is free to use, explain how to keep the result, identify a distinct reader need and make one limitation clear. Link to the edition you checked. Write the commentary yourself. Remove or correct a link if that route changes.
+
+A listing makes no claim that a person here has completed the exercise or that its author endorses us. The seven rules below apply before we describe a method as a tested recommendation or offer a tested agent walkthrough. A simulation cannot replace the human check.
+
+## Choose for the reader
 
 Start with the reader's predicament. A person with a spare evening, someone who finds December easier to remember than February, and someone who wants to compare ten years of answers have different needs. Maintain a private list of those needs, the strongest existing answer and the case for adding another method.
 
 Search first-party essays, books, workbooks and project repositories. Use community lists as leads. Seek methods from outside productivity publishing and in their original languages where a fluent reviewer is available. A large following, polished website or entertaining launch post earns no credit.
 
-Publish only entries that clear the bar. A new edition usually updates the same catalogue entry. Create a separate entry only when the experience and the reader's choice materially change.
+Recommend a method as tested only when it meets all seven rules. A new edition usually updates the same catalogue entry. Create a separate entry only when the experience and the reader's choice materially change.
 
-## From lead to publication
+## From a source link to a tested recommendation
 
 1. **Trace the source.** Open the complete method. Record the creator's own title, byline, upstream influences, original URL, author page, edition, publication and access dates. Identify translators and adapters separately. Resolve redirects and record what the link actually delivers. A landing page alone qualifies as a lead.
 2. **Try it.** A reviewer follows the same free link readers will see and completes the method from a fresh start without an agent. Record actual elapsed time, number of sittings, setup, access hurdles, decisions and where the reviewer stalled. Use fictional answers for demonstrations. Keep private answers out of the evidence record. Test the proposed agent route separately.
 3. **Compare it.** Do a side-by-side read against its nearest neighbour using the same fictional year. Identify what this method surfaced that the other missed, and at what cost. If both lead to the same decision for the same reader, keep the better supported one.
-4. **Write and challenge.** Draft the short listing and full entry from the evidence. A second reader checks the claims against sources, tries the links and names the most misleading sentence. Rework it. The editor records a decision and one reason.
+4. **Write and challenge.** Write the short listing and full entry from the evidence. A second reader checks the claims against sources, tries the links and names the most misleading sentence. Rework it. The editor records a decision and one reason.
 5. **Publish and revisit.** Release the accepted edition with its check date, reviewer credit and correction route. Recheck links monthly during maintenance and inspect the edition before each year-end. A changed paywall, missing source, substantive revision or author correction triggers a fresh review. If the free route disappears, withdraw the recommendation until a complete free route is verified again.
 
 ## Admission rules
