@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Annual and quarterly reflection guides · Open Reflections</title>
-<meta name="description" content="A free guide to annual and quarterly reflection methods, curated by Marcus Bearden. Find one that suits what you need, with its limits explained plainly.">
+<meta name="description" content="A free guide to annual and quarterly reflection methods, curated by Marcus Bearden. Choose by what you want to remember, learn or change.">
 <link rel="canonical" href="https://reflections.marcusbearden.com/">
 <meta property="og:title" content="Annual and quarterly reflection guides · Open Reflections">
-<meta property="og:description" content="A free guide to annual and quarterly reflection methods, curated by Marcus Bearden. Find one that suits what you need, with its limits explained plainly.">
+<meta property="og:description" content="A free guide to annual and quarterly reflection methods, curated by Marcus Bearden. Choose by what you want to remember, learn or change.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://reflections.marcusbearden.com/">
 <meta property="og:image" content="https://reflections.marcusbearden.com/share.png">
@@ -29,252 +29,190 @@
   <a class="cta" href="#compass">Find your guide ↓</a>
 </header>
 <main id="main">
-<div id="compass"></div>
-<section id="chooser" aria-labelledby="question">
-  <h2 id="question">What would you like from your reflection?</h2>
-  <div class="switch" role="group" aria-label="Review period">
-    <button aria-pressed="true" data-period="annual">Annual</button>
-    <button aria-pressed="false" data-period="quarterly">Quarterly</button>
+<section id="compass" aria-label="Choose a guide">
+  <div class="toolbar" hidden>
+    <div class="switch" role="group" aria-label="Review period">
+      <button data-period="annual" aria-pressed="true">Annual</button>
+      <button data-period="quarterly" aria-pressed="false">Quarterly</button>
+    </div>
+    <div class="views" role="group" aria-label="Layout">
+      <button data-view="list" aria-pressed="true"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14"/></svg>List</button>
+      <button data-view="map" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 9h16M9 1v16"/><circle cx="4" cy="4" r="2"/><circle cx="14" cy="13" r="2"/></svg>Map</button>
+    </div>
   </div>
-  <div class="match">
-    <div>
-      <div id="dial"><svg viewBox="0 0 560 560" aria-hidden="true">
-          <defs>
-            <filter id="needleShadow" x="-30%" y="-30%" width="160%" height="160%">
-              <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#1c3b34" flood-opacity="0.14"/>
-            </filter>
-          </defs>
-
-          <circle cx="280" cy="280" r="268" fill="#f4f1e9" stroke="#e3e0d8" stroke-width="1"/>
-
-          <circle class="dial-ring-draw" cx="280" cy="280" r="240" fill="none" stroke="#e8e5df" stroke-width="1"/>
-          <circle class="dial-ring-draw" cx="280" cy="280" r="156" fill="none" stroke="#e5e2da" stroke-width="1"/>
-
-          <line x1="280" y1="94" x2="280" y2="466" stroke="#bdc5bc" stroke-width="1"/>
-          <line x1="94" y1="280" x2="466" y2="280" stroke="#bdc5bc" stroke-width="1"/>
-
-          <g id="dialTicks"></g>
-
-          <g class="dial-needle-scale">
-            <g id="needleGroup" transform="rotate(0 280 280)" filter="url(#needleShadow)">
-              <polygon points="280,141 287,266 280,294 273,266" fill="#d44a29"/>
-              <polygon points="280,318 284,288 280,294 276,288" fill="#1c3b34" opacity="0.25"/>
-            </g>
-          </g>
-
-          <circle cx="280" cy="280" r="13" fill="#1c3b34"/>
-          <circle cx="280" cy="280" r="3" fill="#faf8f0"/>
-        </svg>
-        <div class="handle" aria-hidden="true"></div>
-        <div id="choices" role="group" aria-label="What you want from your review"></div>
+  <h2 id="question">What would you like to <i>take away?</i></h2>
+  <div id="map" hidden>
+    <div class="field">
+      <span class="north">Many themes</span>
+      <div class="plot">
+        <div class="axes"><span>Look back</span><span>Plan ahead</span></div>
+        <div id="points" role="group" aria-label="Choose a guide on the map"></div>
       </div>
-      <p class="hint">Pick a goal or drag from the centre. <a href="#guides">Compare guides ↓</a></p>
+      <span class="south">One focus</span>
     </div>
     <div id="reading" aria-live="polite" aria-atomic="true"></div>
+    <small class="caption">Select a name to see how the guide works. The positions reflect my reading of each guide.</small>
   </div>
-</section>
-<section id="guides">
-  <h2>Compare the guides</h2>
-  <p class="jump"><a href="#annual">Annual</a> · <a href="#quarterly">Quarterly</a></p>
-  <p>Open a row to see how it works. Times come from the authors. You can use each guide for free and keep your own notes.</p>
-<section id="annual" aria-label="Annual guides">
-<h3>Annual guides</h3>
-<div class="columns" aria-hidden="true"><span>Author</span><span>What you want</span><span>Time</span><span>Worth knowing</span></div>
-<details id="clear">
-  <summary>
-    <strong>James Clear</strong>
-    <span class="need">I already have a few moments in mind.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">If you work from memory, the quiet months can vanish.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Start with what went well, what was difficult and where you’re heading. Clear’s 2013 review shows you what that looks like.</p>
-    <p>Write in your own words. A few lines on each might be enough. Some later examples finish with what Clear learnt. <a href="https://jamesclear.com/2013-annual-review">Read the 2013 example</a>.</p>
-
-    <p><b>What you’ll have</b> · A short note on strengths, difficulties and direction.</p>
-    <a class="source" href="https://jamesclear.com/annual-review">Annual Reviews ↗</a> <small>2013 example</small>
-    <p class="alt"><b>Or try <a href="#schlafman">Steve Schlafman</a>.</b> A month at a time may bring back things you’d forgotten.</p>
+  <div id="guides">
+  <section id="annual">
+    <h3>Annual guides</h3>
+    <div class="group">
+      <h4><span>01</span>What happened?</h4>
+      <div>
+      <div class="entry">
+        <details id="clear">
+          <summary><span class="choice">Start with three questions from memory</span><span class="author"><b>James Clear</b></span></summary>
+          <div class="explanation">
+            <p>Start with what went well, what was difficult and where you’re heading.</p>
+            <p>A few lines on each are enough to get going. <a href="https://jamesclear.com/2013-annual-review">See how Clear did it in 2013</a>.</p>
+            <a href="https://jamesclear.com/annual-review">Annual Reviews ↗</a> <small>2013 example</small>
+          </div>
+        </details>
+        <a class="open" href="https://jamesclear.com/annual-review" aria-label="Open James Clear’s Annual Reviews">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="schlafman">
+          <summary><span class="choice">Piece the year together, month by month</span><span class="author"><b>Steve Schlafman</b> · 4 to 5 hours</span></summary>
+          <div class="explanation">
+            <p>Work through your calendar from January. Eight steps take you from a timeline to a first-quarter commitment and a letter to yourself.</p>
+            <p>The guide saves in your browser. Download a backup to keep your work, including the letter.</p>
+            <a href="https://reflect.steveschlafman.com/">Annual Reflection Guide ↗</a> <small>2026/27</small>
+          </div>
+        </details>
+        <a class="open" href="https://reflect.steveschlafman.com/" aria-label="Open Steve Schlafman’s Annual Reflection Guide">Open ↗</a>
+      </div>
+      </div>
+    </div>
+    <div class="group">
+      <h4><span>02</span>What did I learn?</h4>
+      <div>
+      <div class="entry">
+        <details id="abdaal">
+          <summary><span class="choice">Pick one lesson you’d pass on</span><span class="author"><b>Ali Abdaal</b></span></summary>
+          <div class="explanation">
+            <p>Choose from three opening questions and 18 optional ones. I’d start with the lesson you’d most like a friend to know.</p>
+            <a href="https://aliabdaal.com/newsletter/the-most-important-thing-i-do-each-year/">Ali’s annual questions ↗</a> <small>20 Dec 2020</small>
+          </div>
+        </details>
+        <a class="open" href="https://aliabdaal.com/newsletter/the-most-important-thing-i-do-each-year/" aria-label="Open Ali Abdaal’s annual questions">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="bloom">
+          <summary><span class="choice">Work out what changed your mind</span><span class="author"><b>Sahil Bloom</b> · 2 to 4 hours</span></summary>
+          <div class="explanation">
+            <p>Seven questions explore where your energy went, what you came to believe and the chances you didn’t take.</p>
+            <p>Try naming the experience that changed your mind.</p>
+            <a href="https://www.sahilbloom.com/newsletter/the-personal-annual-review">The Personal Annual Review ↗</a> <small>9 Dec 2026</small>
+          </div>
+        </details>
+        <a class="open" href="https://www.sahilbloom.com/newsletter/the-personal-annual-review" aria-label="Open Sahil Bloom’s The Personal Annual Review">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="ango">
+          <summary><span class="choice">See how your answers to 40 questions change</span><span class="author"><b>Steph Ango</b></span></summary>
+          <div class="explanation">
+            <p>Keep a dated copy of your answers and note any questions you change. The list covers everything from favourite meals to illness, loss and money.</p>
+            <a href="https://stephango.com/40-questions">40 questions ↗</a> <small>Annual list</small>
+          </div>
+        </details>
+        <a class="open" href="https://stephango.com/40-questions" aria-label="Open Steph Ango’s 40 questions">Open ↗</a>
+      </div>
+      </div>
+    </div>
+    <div class="group">
+      <h4><span>03</span>What do I want next?</h4>
+      <div>
+      <div class="entry">
+        <details id="ferriss">
+          <summary><span class="choice">Make time for what you enjoyed</span><span class="author"><b>Tim Ferriss</b> · 30 to 60 min</span></summary>
+          <div class="explanation">
+            <p>Go through your diary a week at a time. Put your favourite things back in the calendar and decide what you’ll turn down.</p>
+            <p>The introduction mentions the death of a child. You can start at the numbered steps.</p>
+            <a href="https://tim.blog/2025/12/26/past-year-review/">Past Year Review ↗</a> <small>26 Dec 2025</small>
+          </div>
+        </details>
+        <a class="open" href="https://tim.blog/2025/12/26/past-year-review/" aria-label="Open Tim Ferriss’s Past Year Review">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="together">
+          <summary><span class="choice">Plan the year together</span><span class="author"><b>YearCompass</b> · A few hours</span></summary>
+          <div class="explanation">
+            <p>The 20-page booklet takes you through the year you’ve had and what you’d like next. It works on your own too.</p>
+            <p><b>For two</b> · Take a copy each and choose one page you’d like to share. Agree something specific, such as which weekends you’ll keep free. <a href="https://yearcompass.com/">Other formats</a></p>
+            <a href="https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf">YearCompass · UK English PDF ↗</a> <small>2026/27</small>
+          </div>
+        </details>
+        <a class="open" href="https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf" aria-label="Open the YearCompass PDF">Open ↗</a>
+      </div>
+      </div>
+    </div>
+  </section>
+  <section id="quarterly">
+    <h3>Quarterly guides</h3>
+    <div class="group">
+      <h4><span>01</span>What changed this quarter?</h4>
+      <div>
+      <div class="entry">
+        <details id="feelings">
+          <summary><span class="choice">Think about how the quarter felt</span><span class="author"><b>Jane Taylor</b></span></summary>
+          <div class="explanation">
+            <p>Revisit your intentions, how you feel now and what helped you along the way.</p>
+            <a href="https://janetaylor.net/why-do-a-personal-quarterly-review/">Personal quarterly review ↗</a> <small>Two steps</small>
+          </div>
+        </details>
+        <a class="open" href="https://janetaylor.net/why-do-a-personal-quarterly-review/" aria-label="Open Jane Taylor’s Personal quarterly review">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="surprises">
+          <summary><span class="choice">Compare your plans with what actually happened</span><span class="author"><b>Sarah K Peck</b></span></summary>
+          <div class="explanation">
+            <p>Set your goals beside the work you did. What surprised you, and what would you leave room for next time?</p>
+            <a href="https://www.sarahkpeck.com/2018/06/how-to-do-a-quarterly-review/">How to do a quarterly review ↗</a> <small>25 Jun 2018</small>
+          </div>
+        </details>
+        <a class="open" href="https://www.sarahkpeck.com/2018/06/how-to-do-a-quarterly-review/" aria-label="Open Sarah K Peck’s How to do a quarterly review">Open ↗</a>
+      </div>
+      </div>
+    </div>
+    <div class="group">
+      <h4><span>02</span>What deserves my attention next?</h4>
+      <div>
+      <div class="entry">
+        <details id="priorities">
+          <summary><span class="choice">Choose priorities for the next 90 days</span><span class="author"><b>Ali Abdaal</b></span></summary>
+          <div class="explanation">
+            <p>Start with the wins from the last 90 days. Which deserve more of your time next quarter?</p>
+            <a href="https://aliabdaal.com/newsletter/its-time-for-your-quarterly-reflection/">Quarterly reflection ↗</a> <small>3 Jul 2024</small>
+          </div>
+        </details>
+        <a class="open" href="https://aliabdaal.com/newsletter/its-time-for-your-quarterly-reflection/" aria-label="Open Ali Abdaal’s Quarterly reflection">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="progress">
+          <summary><span class="choice">Decide which annual goals still matter</span><span class="author"><b>Leanna Lee</b></span></summary>
+          <div class="explanation">
+            <p>Use your monthly and quarterly notes to see what’s moved. Decide which goals to keep, change or drop.</p>
+            <a href="https://zapier.com/blog/quarterly-monthly-check-ins/">Monthly and quarterly check-ins ↗</a> <small>11 Mar 2024</small>
+          </div>
+        </details>
+        <a class="open" href="https://zapier.com/blog/quarterly-monthly-check-ins/" aria-label="Open Leanna Lee’s Monthly and quarterly check-ins">Open ↗</a>
+      </div>
+      </div>
+    </div>
+  </section>
   </div>
-</details>
-<details id="schlafman">
-  <summary>
-    <strong>Steve Schlafman</strong>
-    <span class="need">Everything before December feels like a blur.</span>
-    <span class="time">4 to 5 hours</span>
-    <span class="limit">You’ll need several hours. Clearing your browser data can wipe your work.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Start with January and work through your calendar. Over eight steps, you’ll revisit what matters to you, choose a commitment for the first quarter and write yourself a letter.</p>
-    <p>The interactive guide opens without an email address. Stay in the same browser and download a private backup. It includes your letter. Step seven suggests a check-in on 31 March.</p>
-
-    <p><b>What you’ll have</b> · A first-quarter commitment and a letter.</p>
-    <a class="source" href="https://reflect.steveschlafman.com/">Annual Reflection Guide ↗</a> <small>2026/27</small>
-    <p class="alt"><b>Or try <a href="#together">YearCompass</a>.</b> You can work on paper and compare notes with someone else.</p>
-  </div>
-</details>
-<details id="ango">
-  <summary>
-    <strong>Steph Ango</strong>
-    <span class="need">I want to see how my answers change over time.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">Some questions cover bereavement, illness and money. Skip any you’d rather leave.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Answer the same 40 questions each year. Keep the wording stable so you can compare your answers, and skip any you’d rather leave.</p>
-    <p>Keep the list open beside a dated note. Mark any questions you change so you can tell which answers you can compare.</p>
-
-    <p><b>What you’ll have</b> · A dated set of answers to revisit next year.</p>
-    <a class="source" href="https://stephango.com/40-questions">40 questions ↗</a> <small>Annual list</small>
-    <p class="alt"><b>Or try <a href="#clear">James Clear</a>.</b> It asks three questions, which may suit you if forty feels like too many.</p>
-  </div>
-</details>
-<details id="ferriss">
-  <summary>
-    <strong>Tim Ferriss</strong>
-    <span class="need">I want to make time for the things I enjoyed.</span>
-    <span class="time">30 to 60 min</span>
-    <span class="limit">The introduction mentions the death of a child. A sparse diary can miss a lot.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Go through your calendar a week at a time. Pick out the highs and lows. Put more of what you enjoyed in the diary and list what you’d turn down.</p>
-    <p>Start at the numbered steps if you’d prefer to skip the introduction. Keep both lists. A walk with a friend costs nothing.</p>
-
-    <p><b>What you’ll have</b> · Dates in the diary and a list of things to decline.</p>
-    <a class="source" href="https://tim.blog/2025/12/26/past-year-review/">Past Year Review ↗</a> <small>26 Dec 2025</small>
-    <p class="alt"><b>Or try <a href="#bloom">Sahil Bloom</a>.</b> It asks about beliefs and fears as well as your calendar.</p>
-  </div>
-</details>
-<details id="abdaal">
-  <summary>
-    <strong>Ali Abdaal</strong>
-    <span class="need">I’d like to take one useful lesson from the year.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">You might learn something useful about one day and miss the rest of the year.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Pick any of three opening questions, then dip into 18 optional ones. Stay with one thread, perhaps a lesson you’d pass on to someone else.</p>
-    <p>You can stop after one answer. Write it somewhere you’ll find it again.</p>
-
-    <p><b>What you’ll have</b> · One lesson you can explain to someone else.</p>
-    <a class="source" href="https://aliabdaal.com/newsletter/the-most-important-thing-i-do-each-year/">Ali’s annual questions ↗</a> <small>20 Dec 2020</small>
-    <p class="alt"><b>Or try <a href="#clear">James Clear</a>.</b> Three set questions give you a clearer stopping point.</p>
-  </div>
-</details>
-<details id="bloom">
-  <summary>
-    <strong>Sahil Bloom</strong>
-    <span class="need">I want to understand what changed my mind this year.</span>
-    <span class="time">2 to 4 hours</span>
-    <span class="limit">Looking back at missed opportunities can be uncomfortable.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Use seven questions to look at what changed your mind, what gave you energy and what wore you out. Consider fears, missed chances and what you learnt.</p>
-    <p>Keep your calendar handy. Note a belief you’ve reconsidered and the experience that changed it. Keep the answers in your own document.</p>
-
-    <p><b>What you’ll have</b> · A note on what changed your mind and why.</p>
-    <a class="source" href="https://www.sahilbloom.com/newsletter/the-personal-annual-review">The Personal Annual Review ↗</a> <small>9 Dec 2026</small>
-    <p class="alt"><b>Or try <a href="#ferriss">Tim Ferriss</a>.</b> It takes 30 to 60 minutes and stays close to your calendar.</p>
-  </div>
-</details>
-<details id="together">
-  <summary>
-    <strong>YearCompass</strong>
-    <span class="need">We’d like to do this together.</span>
-    <span class="time">A few hours</span>
-    <span class="limit">Forgiveness and letting go can be difficult. You decide what to share.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Use a copy each. The 20-page booklet takes you through the past year, what you’d like to leave behind and what you want next. It works on your own too.</p>
-    <p>Open the UK booklet beside your own notes. Page 2 explains how to work in a group. You can do it without a printer. <a href="https://yearcompass.com/">Other formats and languages</a>.</p>
-    <h3>Trying this as a couple?</h3>
-    <p>Here’s how I’d adapt it. Agree upfront that either of you can pass without explaining why. Write separately, then each choose one memory and one hope you’d like to share. Leave the rest private.</p>
-    <p>If you both want the same thing, agree what that means in practice. You might keep one evening a month free. If you want different things, leave it there for now.</p>
-    <p><b>What you’ll have</b> · Your own notes on the past year and the next.</p>
-    <a class="source" href="https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf">YearCompass · UK English PDF ↗</a> <small>2026/27</small>
-    <p class="alt"><b>Or try <a href="#schlafman">Steve Schlafman</a>.</b> It guides you on screen and includes a March check-in.</p>
-  </div>
-</details>
-</section>
-<section id="quarterly" aria-label="Quarterly guides">
-<h3>Quarterly guides</h3>
-<div class="columns" aria-hidden="true"><span>Author</span><span>What you want</span><span>Time</span><span>Worth knowing</span></div>
-<details id="priorities">
-  <summary>
-    <strong>Ali Abdaal</strong>
-    <span class="need">I want to turn recent wins into clear priorities.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">Starting with wins can leave an unresolved problem out of view.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Look back at what went well over the past 90 days, then choose your priorities for the next 90.</p>
-    <p>Read the free guide and list your recent wins in your own notes. Choose a few priorities and keep them where you plan your week.</p>
-
-    <p><b>What you’ll have</b> · A short list of priorities for 90 days.</p>
-    <a class="source" href="https://aliabdaal.com/newsletter/its-time-for-your-quarterly-reflection/">Quarterly reflection ↗</a> <small>3 Jul 2024</small>
-    <p class="alt"><b>Or try <a href="#surprises">Sarah K Peck</a>.</b> It gives more room to earlier goals and surprises.</p>
-  </div>
-</details>
-<details id="feelings">
-  <summary>
-    <strong>Jane Taylor</strong>
-    <span class="need">I want to check in without making a plan.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">Intentions can stay vague when you need a decision or a deadline.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Think back to your intentions for the quarter, what helped and how you feel now. Taylor shares two steps you can use on their own.</p>
-    <p>Open the free guide and answer whatever feels useful in a private note. Save it to revisit next quarter.</p>
-
-    <p><b>What you’ll have</b> · A few honest lines about feelings and intentions.</p>
-    <a class="source" href="https://janetaylor.net/why-do-a-personal-quarterly-review/">Personal quarterly review ↗</a> <small>Two steps</small>
-    <p class="alt"><b>Or try <a href="#priorities">Ali Abdaal</a>.</b> It finishes with priorities you can act on.</p>
-  </div>
-</details>
-<details id="surprises">
-  <summary>
-    <strong>Sarah K Peck</strong>
-    <span class="need">I want to compare my plans with what happened.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">It’s harder to use if you didn’t write down your earlier goals.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Return to the goals you set before the quarter began. Look at what happened to them, then make room for whatever surprised you.</p>
-    <p>Keep a note of the work you hadn’t planned for. Would you leave room for it next quarter?</p>
-
-    <p><b>What you’ll have</b> · A note on past goals and surprises.</p>
-    <a class="source" href="https://www.sarahkpeck.com/2018/06/how-to-do-a-quarterly-review/">How to do a quarterly review ↗</a> <small>25 Jun 2018</small>
-    <p class="alt"><b>Or try <a href="#feelings">Jane Taylor</a>.</b> You don’t need any earlier goals to begin.</p>
-  </div>
-</details>
-<details id="progress">
-  <summary>
-    <strong>Leanna Lee</strong>
-    <span class="need">I want to see whether I’m on track for the year.</span>
-    <span class="time">No estimate</span>
-    <span class="limit">You’ll need a goal to revisit. Examples touch on income and mental health.</span>
-  </summary>
-  <div class="body">
-    <p class="how">Set your annual goals beside what you’ve done this month or quarter. Check the progress on each one and decide what needs attention.</p>
-    <p>Use the questions in the article and the notes you already have. You can skip the template.</p>
-
-    <p><b>What you’ll have</b> · An updated view of progress on each goal.</p>
-    <a class="source" href="https://zapier.com/blog/quarterly-monthly-check-ins/">Monthly and quarterly check-ins ↗</a> <small>11 Mar 2024</small>
-    <p class="alt"><b>Or try <a href="#surprises">Sarah K Peck</a>.</b> It leaves more room for things you didn’t plan.</p>
-  </div>
-</details>
-</section>
+  <small class="caption" id="list-note">Choose a title for the details or go straight to the free guide. Times come from the authors.</small>
 </section>
 <aside>
-  <h2>Would a reset be enough?</h2>
-  <p>Sometimes the most useful thing you can do in December is decide what you’d like an ordinary Wednesday to look like.</p>
+  <h2>Start with an ordinary Wednesday</h2>
+  <p>What would you like to have time for in a normal week? I’d work backwards from there.</p>
   <a class="cta" href="reset/index.html">Read the year-end reset ↗</a>
 </aside>
 <section class="notes">
   <h2>About Open Reflections</h2>
-  <p>I’ve picked these guides because they help you do different things. Each link takes you to the author’s own work. The comparisons are mine.</p>
-  <p>This site doesn’t collect your answers. Use paper or a private note, and check how other sites handle anything you enter there.</p>
-  <p>If you’d like an agent to ask one question at a time, <a href="https://github.com/Tasogarre/open-reflections#using-an-agent">start with a private copy</a>. Check where your agent sends and stores your writing first.</p>
-  <small>Sources checked 23 December 2026 · <a href="https://github.com/Tasogarre/open-reflections/issues">Flag a broken link or correction</a></small>
+  <p>I’ve picked these guides for the different questions they help you answer. Each opens on the author’s own site. Your answers stay off Open Reflections.</p>
+  <p>Prefer to talk it through? <a href="https://github.com/Tasogarre/open-reflections#using-an-agent">Use a private copy</a> and ask your agent to take you through one question at a time.</p>
+  <small>23 December 2026 · <a href="https://github.com/Tasogarre/open-reflections/issues">Suggest a correction</a></small>
 </section>
 </main>
 <script src="compass.js"></script>
