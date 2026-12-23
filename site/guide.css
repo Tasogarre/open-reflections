@@ -28,7 +28,7 @@ section,details{scroll-margin-top:18px}
 [hidden]{display:none!important}
 #compass{max-width:990px;margin:0 auto;padding:40px 0 52px}
 .toolbar,.views,.switch,.group,.open,.axes{display:flex;align-items:center}
-.toolbar{justify-content:space-between;gap:8px}
+.toolbar{flex-wrap:wrap;justify-content:space-between;gap:8px}
 button{color:inherit;border:none;font:600 14px/1.2 Jakarta,Arial,sans-serif;cursor:pointer;background:none}
 .switch{border:1px solid #cccec3;border-radius:34px;padding:3px}
 .switch button{min-height:40px;padding:0 22px;border-radius:32px}
@@ -36,9 +36,22 @@ button{color:inherit;border:none;font:600 14px/1.2 Jakarta,Arial,sans-serif;curs
 .views svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.5}
 .views button[aria-pressed=true]{color:var(--rust);border-color:currentColor}
 .toolbar button:hover{text-decoration:underline;text-underline-offset:4px}
-#question{margin:32px 0 25px}
-#question i{color:var(--rust)}
-.ready #guides h3{display:none}
+#question,#pair-question{margin:32px 0 25px}
+#question i,#pair-question i{color:var(--rust)}
+.ready #guides [data-collection]>h3{display:none}
+.hero-pair{display:block;width:fit-content;margin:12px auto;padding:6px 12px;font-size:14px;font-weight:600;background:#fbf8f2ed;border-radius:8px}
+.pair-intro{max-width:700px;margin:0 0 25px}
+.more{border-top:1px solid var(--rule)}
+.more>summary{padding:13px 0 15px 27px;font-weight:500;font-size:14px;color:var(--green)}
+.more>summary:before{top:12px}
+.more>summary:hover{text-decoration:underline;text-underline-offset:4px}
+.more[open]>summary{color:var(--rust)}
+#tenq{margin-top:30px;background:#f4ede0;border-left:3px solid var(--rust);padding:clamp(18px,3vw,34px)}
+#tenq h3{margin-top:10px;font-size:clamp(27px,3vw,38px)}
+#tenq p{max-width:700px;font-size:15px}
+#tenq a{display:inline-block;margin-right:20px;font-weight:600;font-size:14px;padding:6px 0}
+#map-scope{margin-bottom:18px}
+#map-scope button{padding:10px 14px}
 .group{align-items:flex-start;gap:6%;border-top:1px solid #b9c5bb;padding:6px 0}
 .group h4{width:28%;font:400 clamp(26px,3vw,36px)/1.06 var(--serif);letter-spacing:-.025em;margin:15px 0;text-wrap:balance}
 .group h4 span{display:block;color:var(--rust);font:600 13px Jakarta,Arial,sans-serif;margin-bottom:10px}
@@ -48,7 +61,7 @@ button{color:inherit;border:none;font:600 14px/1.2 Jakarta,Arial,sans-serif;curs
 summary{list-style:none;cursor:pointer;position:relative;padding:17px 76px 17px 27px}
 summary::-webkit-details-marker{display:none}
 summary:before{content:'+';position:absolute;left:0;top:16px;font:22px/1.1 Arial,sans-serif;color:var(--rust)}
-details[open] summary:before{content:'−'}
+details[open]>summary:before{content:'−'}
 summary:hover .choice{text-decoration:underline;text-underline-offset:4px}
 .choice{display:block;font-size:17px;font-weight:600;line-height:1.4}
 .author{display:block;color:var(--muted);font-size:14px;margin-top:3px}
@@ -111,10 +124,10 @@ aside p{max-width:560px;margin:20px auto 26px}
   .hero p{font-size:14px;max-width:360px}
   main{width:90%}
   #compass{padding:18px 0 35px}
-  #question{margin:23px 0;font-size:34px}
+  #question,#pair-question{margin:23px 0;font-size:34px}
   .toolbar{flex-wrap:wrap}
   .toolbar button{font-size:13px}
-  .switch button{padding:0 11px}
+  .switch button{padding:0 clamp(7px,2.7vw,14px)}
   .views button{padding:12px 7px;gap:4px}
   .group{display:block}
   .group h4{width:auto;margin:13px 0 0}

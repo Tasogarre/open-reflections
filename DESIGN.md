@@ -4,7 +4,7 @@
 
 ## The website
 
-Keep the winter landscape and the choice of a guide or a reset on the first screen. The list groups annual guides under three questions. Each row links straight to the author and opens for more detail. The optional map shows how far each guide looks ahead and how much ground it covers. Positions are editorial judgements. The list works without JavaScript. The essay has its own page.
+Keep the winter landscape and the choice of a guide or a reset on the first screen. The list opens with three questions and two choices for each. More guides sit one click away. Couples can choose between talking about their relationship and reviewing their own years together. Each row links straight to the author and opens for more detail. The optional map shows how far each guide looks ahead and how much ground it covers. Positions are editorial judgements. The list works without JavaScript. The essay has its own page.
 
 The original winter illustration and earlier compass design were generated for this site with Juice and adapted here. [Juice’s output terms](https://tryjuice.ai/terms) cover publication. Newsreader and Plus Jakarta Sans are self-hosted with their [Newsreader](site/fonts/newsreader.txt) and [Plus Jakarta Sans](site/fonts/plus-jakarta-sans.txt) licences.
 

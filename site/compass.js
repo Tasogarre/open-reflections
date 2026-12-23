@@ -1,26 +1,21 @@
-// Editorial positions, from past to future (x) and broad to focused (y).
-const positions = {
-  annual: {
-    clear: [34, 64], schlafman: [60, 14], abdaal: [17, 85],
-    bloom: [32, 34], ango: [15, 14], ferriss: [79, 78], together: [81, 34]
-  },
-  quarterly: {
-    feelings: [21, 72], surprises: [29, 22],
-    priorities: [80, 76], progress: [68, 22]
-  }
-};
+// Both the list and the map use the entries in the HTML.
 const byId = id => document.getElementById(id);
-const points = byId('points');
-const selected = {annual: 'abdaal', quarterly: 'priorities'};
+const collections = [...document.querySelectorAll('[data-collection]')];
+const controls = [...document.querySelectorAll('[data-period],[data-view],[data-set]')];
+const selected = new Map();
 let period = 'annual';
 let view = 'list';
+let set = 'primary';
 
-function choose(id) {
-  selected[period] = id;
-  for (const marker of points.children) {
-    marker.setAttribute('aria-pressed', marker.dataset.id === id);
+function selectionKey() {
+  return period === 'annual' ? set : period;
+}
+
+function choose(entry) {
+  selected.set(selectionKey(), entry);
+  for (const marker of byId('points').children) {
+    marker.setAttribute('aria-pressed', marker.dataset.id === entry.id);
   }
-  const entry = byId(id);
   const heading = document.createElement('h3');
   heading.textContent = entry.querySelector('.choice').textContent;
   const label = entry.querySelector('.author').cloneNode(true);
@@ -28,50 +23,70 @@ function choose(id) {
   const paragraphs = [...entry.querySelectorAll('.explanation p')].map(p => p.cloneNode(true));
   const open = entry.parentElement.querySelector('.open').cloneNode(true);
   open.className = 'cta';
-  open.textContent = id === 'together'
-    ? 'Open YearCompass ↗' : 'Open the guide ↗';
+  open.textContent = entry.dataset.action || 'Open the guide ↗';
   byId('reading').replaceChildren(label, heading, ...paragraphs, open);
 }
 
-function show() {
-  const map = view === 'map';
-  for (const button of document.querySelectorAll('[data-period],[data-view]')) {
-    button.setAttribute('aria-pressed', button.dataset.period === period || button.dataset.view === view);
-  }
-  for (const key of Object.keys(positions)) byId(key).hidden = key !== period;
-  byId('map').hidden = !map;
-  byId('guides').hidden = map;
-  byId('list-note').hidden = map;
-  if (!map) return;
-
+function plot() {
+  const entries = [...byId(period).querySelectorAll('details[data-point]')].filter(entry =>
+    period !== 'annual' || Boolean(entry.closest('.more')) === (set === 'more')
+  );
+  const points = byId('points');
   points.replaceChildren();
-  for (const [id, [x, y]] of Object.entries(positions[period])) {
-    const entry = byId(id);
-    const name = entry.querySelector('b').textContent;
+  for (const entry of entries) {
+    const [x, y] = entry.dataset.point.split(',');
     const marker = document.createElement('button');
-    marker.dataset.id = id;
+    const name = entry.dataset.short || entry.querySelector('b').textContent;
+    marker.dataset.id = entry.id;
     marker.textContent = name;
     marker.style.left = x + '%';
     marker.style.top = y + '%';
     marker.setAttribute('aria-label', name + '. ' + entry.querySelector('.choice').textContent);
-    marker.onclick = () => choose(id);
+    marker.onclick = () => choose(entry);
     points.append(marker);
   }
-  choose(selected[period]);
+  choose(selected.get(selectionKey()) || entries[0]);
+}
+
+function show() {
+  const map = view === 'map';
+  const state = {period, view, set};
+  for (const control of controls) {
+    const active = Object.keys(state).some(key => control.dataset[key] === state[key]);
+    control.setAttribute('aria-pressed', active);
+  }
+  for (const section of collections) section.hidden = section.id !== period;
+  byId('tenq').hidden = period !== 'annual';
+  byId('map').hidden = !map;
+  byId('guides').hidden = map;
+  byId('map-scope').hidden = !map || period !== 'annual';
+  byId('question').hidden = period === 'couples';
+  byId('pair-question').hidden = period !== 'couples';
+  byId('list-note').hidden = map;
+  if (map) plot();
 }
 
 function followLink() {
   const target = byId(location.hash.slice(1));
   if (!target) return;
-  if (target.matches('details')) {
-    period = target.closest('section').id;
-    selected[period] = target.id;
+  const parent = target.id === 'tenq' ? byId('annual') : target.closest('[data-collection]');
+  if (parent) {
+    period = parent.id;
     view = 'list';
+    const more = target.closest('.more');
+    set = more ? 'more' : 'primary';
+    if (more) more.open = true;
+    if (target.matches('details[data-point]')) selected.set(selectionKey(), target);
     show();
-    target.open = true;
-    target.querySelector('summary').focus({preventScroll: true});
-  } else if (target.id === 'map' || target.id === 'guides' || Object.hasOwn(positions, target.id)) {
-    if (Object.hasOwn(positions, target.id)) period = target.id;
+    if (target.matches('details')) {
+      target.open = true;
+      target.querySelector('summary').focus({preventScroll: true});
+    }
+    if (target === parent) {
+      byId('compass').scrollIntoView();
+      return;
+    }
+  } else if (target.id === 'map' || target.id === 'guides') {
     view = target.id === 'map' ? 'map' : 'list';
     show();
     byId('compass').scrollIntoView();
@@ -79,10 +94,15 @@ function followLink() {
   }
   target.scrollIntoView();
 }
-for (const button of document.querySelectorAll('[data-period],[data-view]')) {
-  button.onclick = () => {
-    period = button.dataset.period || period;
-    view = button.dataset.view || view;
+
+for (const control of controls) {
+  control.onclick = () => {
+    period = control.dataset.period || period;
+    view = control.dataset.view || view;
+    set = control.dataset.set || set;
+    if (control.dataset.view === 'list' && period === 'annual') {
+      for (const extra of byId('annual').querySelectorAll('.more')) extra.open = set === 'more';
+    }
     show();
     if (location.hash && location.hash !== '#compass') history.replaceState(null, '', '#compass');
   };

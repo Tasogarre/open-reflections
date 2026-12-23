@@ -1,33 +1,89 @@
 ![Open Reflections](assets/open-reflections.svg)
 
-**What would you like to take from this year?** If you can already picture a few moments, [James Clear’s three questions](https://jamesclear.com/annual-review) are a good place to start. If you can’t remember February, [Steve Schlafman’s timeline](https://reflect.steveschlafman.com/) will take you through it a month at a time.
+**What would you like to take from this year?** If you’re unsure, start with [James Clear’s three questions](https://jamesclear.com/annual-review). If the year’s a blur, try [Steve Schlafman’s timeline](https://reflect.steveschlafman.com/). You can use each guide for free.
 
-[Compare the guides](https://reflections.marcusbearden.com/#compass) · [Read the year-end reset](https://reflections.marcusbearden.com/reset/) · [See a worked example](PILOT.md#annual-reviews)
+[Compare the guides](https://reflections.marcusbearden.com/#annual) · [For couples](#for-couples) · [Year-end reset](https://reflections.marcusbearden.com/reset/) · [Worked example](PILOT.md#annual-reviews)
 
 ## Choose an annual review
 
-You can use each guide for free. Open the author’s instructions and keep your answers somewhere private.
+### What happened this year?
 
-**I already have a few moments in mind.**<br>
-[James Clear](https://jamesclear.com/annual-review) · Start with what went well, what was difficult and where you’re heading. Clear’s 2013 review shows you what that looks like. If you work from memory, the quiet months can vanish.
+**Sum up the year in three questions**<br>
+[James Clear](https://jamesclear.com/annual-review) · Start from memory. Write about what went well, what was hard and where you’re heading. If you can picture a few moments already, you’ve got enough to start.
 
-**Everything before December feels like a blur.**<br>
-[Steve Schlafman](https://reflect.steveschlafman.com/) · Start with January and work through your calendar. Over eight steps, you’ll revisit what matters to you, choose a commitment for the first quarter and write yourself a letter. You’ll need several hours. Clearing your browser data can wipe your work.
+**Piece the year together, month by month**<br>
+[Steve Schlafman](https://reflect.steveschlafman.com/) · 4 to 5 hours. Open your calendar at January. Eight steps take you from a timeline to a commitment for the first quarter and a letter to yourself. Download a backup from the guide to keep your work.
 
-**I want to see how my answers change over time.**<br>
-[Steph Ango](https://stephango.com/40-questions) · Answer the same 40 questions each year. Keep the wording stable so you can compare your answers, and skip any you’d rather leave. Some questions cover bereavement, illness and money. Skip any you’d rather leave.
+<details>
+<summary>More · Photos and audio, or a record to keep</summary>
 
-**I want to make time for the things I enjoyed.**<br>
-[Tim Ferriss](https://tim.blog/2025/12/26/past-year-review/) · Go through your calendar a week at a time. Pick out the highs and lows. Put more of what you enjoyed in the diary and list what you’d turn down. The introduction mentions the death of a child. A sparse diary can miss a lot.
+**Walk through the year with your photos**<br>
+[Mel Robbins](https://www.melrobbins.com/episode/episode-472/) · Guided audio. Follow the episode with your camera roll, calendar and a notebook. Seven questions take you from highlights and hard moments to what you’ll stop, continue and start.
 
-**I’d like to take one useful lesson from the year.**<br>
-[Ali Abdaal](https://aliabdaal.com/newsletter/the-most-important-thing-i-do-each-year/) · Pick any of three opening questions, then dip into 18 optional ones. Stay with one thread, perhaps a lesson you’d pass on to someone else. You can stop after one answer.
+**See how your answers change each year**<br>
+[Steph Ango](https://stephango.com/40-questions) · 40 questions. Answer the same questions each December and keep a dated copy. If you change a question, mark it so you can see which answers still compare. Topics include illness, loss and money.
 
-**I want to understand what changed my mind this year.**<br>
-[Sahil Bloom](https://www.sahilbloom.com/newsletter/the-personal-annual-review) · Use seven questions to look at what changed your mind, what gave you energy and what wore you out. Consider fears, missed chances and what you learnt. Start with a view you held in January that you’ve since changed.
+</details>
 
-**We’d like to plan next year together.**<br>
-[YearCompass](https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf) · Use a copy each. The 20-page booklet takes you through the past year, what you’d like to leave behind and what you want next. It works on your own too. Forgiveness and letting go can be difficult. You decide what to share.
+### What mattered most?
+
+**See what you missed while you were busy at work**<br>
+[Anne-Laure Le Cunff](https://nesslabs.com/annual-review-template) · At least an hour. Work can easily take over an annual review. Le Cunff gives friendships, health and money the same attention. Look at all nine areas, then decide what you’d like to try next year.
+
+**Decide what to leave behind and what to take forward**<br>
+[YearCompass](https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf) · A few hours · PDF. Work through the year on paper. This 20-page booklet starts with your calendar and takes you from the moments that mattered to your plans for next year.
+
+<details>
+<summary>More · A change of mind or a lesson to share</summary>
+
+**Work out what changed your mind**<br>
+[Sahil Bloom](https://www.sahilbloom.com/newsletter/the-personal-annual-review) · 2 to 4 hours. Seven questions explore your beliefs, what gave you energy, what you held on to and the chances you didn’t take.
+
+**Pick one lesson you’d pass on**<br>
+[Ali Abdaal](https://aliabdaal.com/newsletter/the-most-important-thing-i-do-each-year/) · Choose your questions. Choose from three opening questions and 18 more if you want them. I’d start with the one thing you learnt that a friend might find useful.
+
+</details>
+
+### What would I change?
+
+**Put more of what you enjoyed in the diary**<br>
+[Tim Ferriss](https://tim.blog/2025/12/26/past-year-review/) · 30 to 60 minutes. Go through your calendar week by week. Pick out the highs and lows, book time for the things you’d repeat and list what you’ll turn down. The introduction mentions the death of a child.
+
+**Decide what a good ordinary day looks like**<br>
+[Chris Williamson](https://chriswillx.com/review/) · Free by email. Think about the moments you remember and where your time went. Williamson asks you to picture a good ordinary day, then work back to the habits that would make it possible. The template includes a question about sex.
+
+<details>
+<summary>More · Measurable goals or daily routines</summary>
+
+**Set goals you can revisit each quarter**<br>
+[Chris Guillebeau](https://chrisguillebeau.com/how-to-conduct-your-own-annual-review) · Optional spreadsheet. Look back at what worked and what didn’t. Give each goal a measure and a next step. You can follow the article in your own notes and come back to your plan each quarter.
+
+**Turn what you achieved into a better routine**<br>
+[Tiago Forte](https://fortelabs.com/blog/the-annual-review-is-a-rearchitecture/) · Six steps. If you think you got very little done, pull up your finished projects. Start with what you’re grateful for, describe the year you want and decide which everyday routines would support it.
+
+</details>
+
+## Open your answers a year later
+
+[10Q by Reboot](https://www.doyou10q.com/how_it_works) emails one question a day for ten days during the Jewish High Holidays. You write online and decide what to share. Submit your answers to the vault before it closes and they’ll return before the following Rosh Hashanah. [The next round starts on 1 October 2027](https://www.doyou10q.com/question).
+
+## For couples
+
+### How are we doing?
+
+**Talk about how the two of you are doing**<br>
+[The Gottman Institute](https://www.gottman.com/blog/new-years-relationship-resolutions/) · Nine questions. Take turns talking through nine questions about friendship, time together, intimacy and how you handle disagreements. Find one thing you both want to change and agree what you’ll do.
+
+**Decide how to live out your shared values**<br>
+[Becky Eldredge](https://www.ignatianspirituality.com/yearly-check-in-for-couples/) · Prayer and conversation. In this Christian practice, each of you prays and makes notes separately. Compare what matters to you, then talk through one part of life each evening.
+
+### What do we each want?
+
+**Review your own years side by side**<br>
+[YearCompass](https://booklet.yearcompass.com/en-GB-YearCompass-booklet-A4-printable.pdf) · A few hours · PDF. Take a copy each and work at your own pace. Page two explains how to do this together. You choose what to share.
+
+**Listen together and make your own plans**<br>
+[Mel Robbins](https://www.melrobbins.com/episode/episode-472/) · Guided audio. Robbins describes doing this with her husband. I’d pause after each question, write separately and compare what you each want to stop, keep or start. The optional workbook asks for an email address.
 
 ## Look back at the quarter
 

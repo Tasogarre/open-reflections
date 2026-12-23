@@ -4,7 +4,7 @@
 
 ## Current state
 
-Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The list and map use the same eleven entries. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how we choose guides.
+Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The annual list and map each have two sets of six guides. Show 10Q separately with the date of the next round. Couples and quarterly reviews have their own views. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how we choose guides.
 
 | Read | Use it for |
 | --- | --- |
@@ -28,6 +28,6 @@ Choose a guide for the reader’s situation and explain the trade-off. Human tes
 
 ## Updating the site
 
-Only publish the contents of `site/`. Keep source links, dates, estimates and warnings together in the HTML. Each row has a permanent ID and a matching position in `compass.js`. Keep the comparison available without JavaScript. Never publish the whole checkout.
+Only publish the contents of `site/`. Keep source links, dates, estimates and warnings together in the HTML. Each row has a permanent ID and its map position in the `data-point` attribute. Keep the comparison available without JavaScript. Never publish the whole checkout.
 
 For a new contributor, start with the pilot and send a pull request focused on one editorial claim or one usability improvement. Please use fictional material throughout.
