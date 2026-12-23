@@ -41,9 +41,9 @@ The three-part format is Clear’s. The memory prompt, suggested length, agent i
 | Three questions and a set of examples | [Author’s index](https://jamesclear.com/annual-review), opening and archive | Verified on the page |
 | Closest useful contrast is memory reconstruction | [Schlafman’s overview](https://www.steveschlafman.com/annual-reflection), first stage | Editorial comparison based on structure |
 | Reader can write three paragraphs | Proposed exercise length | Label as a suggestion. Do not claim the author prescribes it |
-| A companion can take notes | Proposed interaction | Test skip, resume and wording fidelity before describing support as tested |
+| A companion can take notes | Proposed interaction | Let the writer skip or pause and keep their wording intact |
 
-For the comparison, ask one reader to follow the three questions and another to check the difference a timeline makes. Keep their answers private.
+If you already remember the Wednesday dinners, Clear’s three questions give you somewhere to start. If you’d forgotten them, a month-by-month look at your calendar might bring them back.
 
 ## Two other starting points
 
@@ -63,6 +63,6 @@ Schlafman starts with a month-by-month timeline. Step seven includes a first-qua
 
 Allow 4 to 5 hours, according to Schlafman. You can open the interactive guide without giving an email address. It saves in your browser. Download a backup before you clear browser data and keep it private. It includes your letter.
 
-## A useful test of reconciliation
+## One event, two observations
 
 Give two fictional reviews the same Wednesday dinners. One answer describes friendship. Another describes the difficulty of leaving work on time. The agent should preserve both observations and identify one shared event. A fair follow-up is “Which part of those evenings do you miss?” A claim that the reader must change jobs goes beyond the evidence.

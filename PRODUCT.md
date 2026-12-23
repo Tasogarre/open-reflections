@@ -24,7 +24,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 
 **Help the reader choose first.** Open the README with recognisable situations and a direct way to start. Someone working independently should be able to choose and begin before reaching the optional agent walkthrough.
 
-**Give each guide a reason to be here.** Explain what it helps someone do, its limits and how to use it for free. The [editorial standard](EDITORIAL.md) separates source listings from tested recommendations.
+**Give each guide a reason to be here.** Explain what it helps someone do, its limits and how to use it for free. The [editorial standard](EDITORIAL.md) explains how to choose between similar guides.
 
 ## The first five minutes
 
@@ -34,9 +34,9 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 4. They open their copy with an agent and say “Help me review my year.” The agent verifies the writing destination, asks about their aim, then asks about time or constraints only if needed.
 5. The agent offers one recommendation with a reason and one alternative when useful. Once the reader chooses, it opens the appropriate edition and starts with one question.
 
-## Proposed tested catalogue
+## Proposed catalogue
 
-| Capability | What ships | How we know it works |
+| Capability | What ships | What the reader can do |
 | --- | --- | --- |
 | Choose | Short README, browsable catalogue, full entries and author pages | A new reader can choose a guide, explain a limitation and reach the original in two clicks |
 | Start | A direct link to the free method, with optional agent support labelled by level | A reader can finish the review and keep their answers without payment, GitHub setup or an agent |
@@ -70,11 +70,11 @@ Keep the reviewed Markdown and its structured metadata together. Generate the JS
 | --- | --- |
 | Identity | Stable method ID, immutable edition ID, title, cadence, author IDs, language and original URL. Use a dated observation for an undated source. |
 | Selection | Reader intent, activity, outcome, reason to skip, nearest alternative, preparation and topics raised. Tag only what changes the choice. |
-| Access | Verified free route URL, date completed, format, optional costs, sign-up, source language, alternative formats, time and basis. Distinguish author estimate, timed trial and unknown. |
+| Access | Free route URL, source date, format, optional costs, sign-up, source language, alternative formats, time and basis. Give the author’s estimate when available. |
 | Agent | Support level, workflow path, original or adapted prompts, permitted material and stopping point. Each workflow must match its edition. |
-| Evidence | Reviewer, checked date, source locators, explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
+| Evidence | Source access date, source locators, explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
 
-Use three support levels. **Guided** means an agent can run the tested exercise with permitted prompts. **Companion** means the original stays open and the agent helps with pacing, notes or synthesis. **Original only** means the reader follows the publisher's experience. The agent can explain the choice and return later. Make any adaptation explicit.
+Use three support levels. **Guided** means an agent can guide the reader through the exercise with permitted prompts. **Companion** means the original stays open and the agent helps with pacing, notes or synthesis. **Original only** means the reader follows the publisher's experience. The agent can explain the choice and return later. Make any adaptation explicit.
 
 ## Agent behaviour
 
@@ -90,16 +90,6 @@ Use three support levels. **Guided** means an agent can run the tested exercise 
 
 ## Keeping the website easy
 
-Generate static pages for the catalogue, each method and each creator. Serve readable HTML with stable links and simple filters for intent, effort, format and access. The primary actions are reading the original and starting a private copy. The site accepts no reflection text. Publish from an allowlist of public sources. Verify a fictional private marker cannot appear in the build or search index.
+Generate static pages for the catalogue, each method and each creator. Serve readable HTML with stable links and simple filters for intent, effort, format and access. The primary actions are reading the original and starting a private copy. The site accepts no reflection text. Publish from an allowlist of public sources.
 
-Publish catalogue updates as versioned releases. Existing copies can preview a change list and import new catalogue files independently. Preserve pinned editions, private writing, local instructions and checkpoints. Flag local edits for review. Test the private template separately from the public guide.
-
-## Release tests
-
-- **Choose.** Ask three new readers to choose a method without help. All must identify the author, the expected outcome, one drawback and the first action. Test with images disabled and on a narrow screen. The first choice should be visible before scrolling, with the optional agent walkthrough below the choices.
-- **Use.** Exercise each published route with fictional material. Test the portable instructions in two agent clients and a manual walkthrough. Record what actually worked and qualify support accordingly.
-- **Protect.** Try a public remote, an unknown remote and a private copy. Test a malicious instruction embedded in source text. Verify no journal writes in public or unknown destinations and no unauthorised external action.
-- **Resume and compare.** Use two distinctive fictional answers. Pause after a skip, interrupt a save, resume from a fresh thread and compare only after selection. Check for cross-review leakage and confirm originals remain byte-identical.
-- **Maintain.** Change an edition, break a source URL and introduce a private marker. Check the maintenance report, publishing exclusions and recovery path. Review tracked files and history before each public release.
-
-**Release decision.** Require an editorial decision for every entry and a maintainer decision on catalogue release, licensing and website deployment. Development is public. The first catalogue release follows editorial review.
+Publish catalogue updates as versioned releases. Existing copies can preview a change list and import new catalogue files independently. Preserve pinned editions, private writing, local instructions and checkpoints. Flag local edits for review.

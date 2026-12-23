@@ -53,6 +53,6 @@ Keep personal answers out of issues, commits and pull requests. Git ignores the 
 
 ## How I chose these guides
 
-Each guide gives you a different way to look back. I’ve linked to the original so you can decide for yourself. These are editorial comparisons. A claim that a guide has been tested requires a separate walkthrough and an independent check.
+I picked each guide for a different reason. If you’d like to change what goes in your diary, I’d start with Tim Ferriss. If you’d rather follow one idea that stayed with you, I’d go with Ali Abdaal. Each link takes you to the author’s own work.
 
 [Editorial standards](EDITORIAL.md) · [Worked examples](PILOT.md) · [Product plan](PRODUCT.md) · [Design notes](DESIGN.md) · [Project handover](HANDOVER.md)

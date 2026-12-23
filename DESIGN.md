@@ -26,9 +26,6 @@ Help anyone choose a review before introducing optional tools. On mobile and des
 
 The [HTML study](README-concept.html) approximates the opening section. Its links currently open the originals. The [README](README.md) pairs each research note with the original source. It uses a [local masthead](assets/open-reflections.svg) and ordinary Markdown. [GitHub formatting and images](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) · [Expandable sections](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections)
 
-## Design checks before publication
+## Reading on different screens
 
-- Render in GitHub light and dark themes, 360 px mobile, tablet and desktop. Check the title for clipping, line density and legibility. Verify keyboard navigation and the reading order at 200% zoom.
-- Switch off images. The reader must still know what the project offers, which review to choose and how to keep a copy private.
-- Test a long author name, an undated edition, an unavailable source and a guide with no stated duration. Keep the catalogue readable without horizontal scrolling.
-- Ask a first-time reader to point to the original, explain one trade-off and start independently. Ask an agent user to locate the privacy step before typing an answer.
+Keep the text legible on a phone, at larger text sizes and in both GitHub themes. The title and links should make sense without the illustration. Readers can follow the full comparison without JavaScript or use the keyboard to choose a goal.
