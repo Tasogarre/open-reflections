@@ -114,3 +114,7 @@ Keep personal answers out of issues, commits and pull requests. Git ignores the 
 I picked each guide for a different reason. If you’d like to change what goes in your diary, I’d start with Tim Ferriss. If you’d rather follow one idea that stayed with you, I’d go with Ali Abdaal. Each link takes you to the author’s own work.
 
 [Editorial standards](EDITORIAL.md) · [Worked examples](PILOT.md) · [Product plan](PRODUCT.md) · [Design notes](DESIGN.md) · [Project handover](HANDOVER.md)
+
+## Borders and Balance
+
+I’m starting a newsletter for people leading AI or growing into it. [Join the waitlist](https://www.marcusbearden.com/newsletter/?via=open-reflections-github) and I’ll email you when the first issue comes out.
