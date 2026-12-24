@@ -26,6 +26,12 @@ Start with [the guide](site/index.html) or [the year-end reset](site/reset/index
 
 Choose a guide for the reader’s situation and explain the trade-off. Human testing and scores aren’t prerequisites for recommending or publishing a method. Ask Marcus to confirm any proposed test or check before building it.
 
+## LinkedIn launch link
+
+The 2026 launch uses `utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026`. On tagged visits, the guide and reset carry those three values to one another and to the newsletter invitation. Umami records the tagged page views. Filter by campaign and hostname to separate the guide from the newsletter. The site stores no campaign cookie and sends no reflection choices or writing to Umami. Anyone can forward the link, so the figures describe use of the link.
+
+Run `node --test tests/campaign.test.mjs` for the offline examples.
+
 ## Updating the site
 
 Only publish the contents of `site/`. Keep source links, dates, estimates and warnings together in the HTML. Each row has a permanent ID and its map position in the `data-point` attribute. Keep the comparison available without JavaScript. Never publish the whole checkout.
