@@ -26,9 +26,20 @@ Start with [the guide](site/index.html) or [the year-end reset](site/reset/index
 
 Choose a guide for the reader’s situation and explain the trade-off. Human testing and scores aren’t prerequisites for recommending or publishing a method. Ask Marcus to confirm any proposed test or check before building it.
 
+## Reading the site figures
+
+In Umami, choose the existing Marcus Bearden website and filter **Hostname** to `reflections.marcusbearden.com`. The guide and reset each count one view on load. Use **Journey** to see the routes readers take. In **Events**, look for these actions.
+
+- **Guide selected** counts a reader opening details in the list or picking a point on the map. The map’s default selection doesn’t count.
+- **Guide link clicked** counts clicks through to the original. Compare `guide`, `author`, `collection`, `group`, `view` and `from` to see which route readers chose. A click can’t tell us whether someone finished a review.
+- **Link clicked** covers named links such as the newsletter, social profiles, reset and supporting examples. Use `link` and `from` to tell them apart. Newsletter registrations are counted separately.
+- **Collection changed**, **View changed**, **Map group changed** and **More guides opened** show how people explore the choices.
+
+Respect Do Not Track and Global Privacy Control. Keep labels in the published HTML. Leave answers, personal identifiers, recordings, link destinations, fragments and arbitrary query strings out of the analytics. Only recognised public referrers and the LinkedIn launch tags go with the page address. Unknown referrers are left blank.
+
 ## LinkedIn launch link
 
-The 2026 launch uses `utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026`. On tagged visits, the guide and reset carry those three values to one another and to the newsletter invitation. Umami records the tagged page views. Filter by campaign and hostname to separate the guide from the newsletter. The site stores no campaign cookie and sends no reflection choices or writing to Umami. Anyone can forward the link, so the figures describe use of the link.
+The 2026 launch uses `utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026`. On tagged visits, the guide and reset carry those three values to one another and to the newsletter invitation. Umami records the tagged page views. Filter by campaign and hostname to separate the guide from the newsletter. The site stores no campaign cookie. The figures include guide choices and clicks, never answers. Anyone can forward the link, so the figures describe use of the link.
 
 Run `node --test tests/campaign.test.mjs` for the offline examples.
 
