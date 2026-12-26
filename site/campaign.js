@@ -5,12 +5,17 @@
   const page = pages.get(location.pathname);
   if (!page) return;
 
-  const tags = new URLSearchParams('utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026');
+  // Only pass along complete, unambiguous campaign labels from our own links.
   const query = new URLSearchParams(location.search);
-  const launch = [...tags].every(([key, value]) => query.getAll(key).length === 1 && query.get(key) === value);
+  const tags = [
+    new URLSearchParams('utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026'),
+    new URLSearchParams('utm_campaign=friends'),
+  ].find(candidate => ['utm_campaign', 'utm_source', 'utm_medium'].every(key =>
+    query.getAll(key).length <= 1 && query.get(key) === candidate.get(key)
+  ));
 
   // Keep placement and campaign attribution independent of the analytics script.
-  if (launch) {
+  if (tags) {
     for (const link of document.querySelectorAll('a[href]')) {
       if (link.getAttribute('href').startsWith('#')) continue;
       const url = new URL(link.href);
@@ -29,7 +34,7 @@
 
   // Use the same clean page address for views and events. Never include a
   // reader's fragment, arbitrary query values or the path they arrived from.
-  const url = launch ? page + '?' + tags : page;
+  const url = tags ? page + '?' + tags : page;
   // Unknown hosts can contain personal subdomains. Keep only public sources.
   const sources = new Set([
     'linkedin.com', 'www.linkedin.com', 'lnkd.in', 'github.com', 'www.marcusbearden.com',
