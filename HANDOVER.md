@@ -41,6 +41,10 @@ Respect Do Not Track and Global Privacy Control. Keep labels in the published HT
 
 Share [the friends link](https://reflections.marcusbearden.com/?utm_campaign=friends). In Umami, filter **UTM Campaign** to `friends` to see visits and clicks from that link. The tag follows the guide, reset and newsletter invitation. It identifies the link, so visits from forwarded copies count too. There’s no separate count of friends who sign up.
 
+## Sharing on X
+
+Use [the X link](https://reflections.marcusbearden.com/?utm_source=x&utm_medium=social&utm_campaign=open-reflections-x-2026). In Umami, filter **UTM Campaign** to `open-reflections-x-2026` for visits and clicks, including forwarded copies. Newsletter registrations still count towards the guide or reset total. There’s no separate registration count for X.
+
 ## LinkedIn launch link
 
 The 2026 launch uses `utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026`. On tagged visits, the guide and reset carry those three values to one another and to the newsletter invitation. Umami records the tagged page views. Filter by campaign and hostname to separate the guide from the newsletter. The site stores no campaign cookie. The figures include guide choices and clicks, never answers. Anyone can forward the link, so the figures describe use of the link.

@@ -9,6 +9,7 @@
   const query = new URLSearchParams(location.search);
   const tags = [
     new URLSearchParams('utm_source=linkedin&utm_medium=social&utm_campaign=open-reflections-2026'),
+    new URLSearchParams('utm_source=x&utm_medium=social&utm_campaign=open-reflections-x-2026'),
     new URLSearchParams('utm_campaign=friends'),
   ].find(candidate => ['utm_campaign', 'utm_source', 'utm_medium'].every(key =>
     query.getAll(key).length <= 1 && query.get(key) === candidate.get(key)
