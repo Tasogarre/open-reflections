@@ -35,7 +35,7 @@ function visit(href, navigator = {}, referrer = '') {
   return { document, links, views, handlers, click, newsletter: links.find(link => link.href.includes('?via=')).href };
 }
 
-for (const campaign of [tags, 'utm_campaign=friends']) {
+for (const campaign of [tags, 'utm_source=x&utm_medium=social&utm_campaign=open-reflections-x-2026', 'utm_campaign=friends']) {
   test(`${campaign} follows the guide, reset and return link, preserving the anchor`, () => {
     const guide = visit(base + '?' + campaign + '&extra=private#annual');
     assert.equal(guide.views.length, 1);
