@@ -8,7 +8,7 @@ const tags = 'utm_source=linkedin&utm_medium=social&utm_campaign=open-reflection
 const read = file => readFileSync(new URL('../site/' + file, import.meta.url), 'utf8');
 const script = read('campaign.js');
 
-function visit(href, navigator = {}) {
+function visit(href, navigator = {}, referrer = '') {
   const location = new URL(href);
   const html = read(location.pathname === '/reset/' ? 'reset/index.html' : 'index.html');
   assert.match(html, /<script defer src="(?:\.\.\/)?campaign\.js"><\/script>/);
@@ -17,7 +17,10 @@ function visit(href, navigator = {}) {
   }));
   const views = [];
   const window = { umami: { track: fn => views.push(fn({ url: href, referrer: 'https://example.org/private' })) } };
+  const handlers = {};
   const document = {
+    referrer,
+    addEventListener: (type, handler) => { handlers[type] = handler; },
     querySelectorAll: () => links,
     createElement: () => ({ dataset: {} }),
     head: { appendChild(tracker) {
@@ -26,7 +29,10 @@ function visit(href, navigator = {}) {
     } },
   };
   runInNewContext(script, { location, document, window, navigator, URL, URLSearchParams });
-  return { links, views, newsletter: links.find(link => link.href.includes('?via=')).href };
+  function click(target, type = 'click', button = 0) {
+    handlers[type]?.({ target: { closest: () => target }, type, button });
+  }
+  return { document, links, views, handlers, click, newsletter: links.find(link => link.href.includes('?via=')).href };
 }
 
 test('only launch tags follow the guide, reset and return link, preserving the anchor', () => {
@@ -53,14 +59,103 @@ test('unrelated, incomplete, ambiguous and local visits stay untagged', () => {
   for (const url of [base, base + '?utm_source=linkedin', base + '?' + tags.replace('linkedin', 'other'),
     base + '?' + tags + '&utm_source=linkedin', 'https://example.org/?' + tags]) {
     const page = visit(url);
-    assert.equal(page.views.length, 0);
+    if (url.startsWith(base)) {
+      assert.deepEqual(page.views.map(view => view.url), ['/']);
+    } else {
+      assert.equal(page.views.length, 0);
+      assert.deepEqual(page.handlers, {});
+    }
     assert.equal(page.newsletter, 'https://www.marcusbearden.com/newsletter/?via=open-reflections-guide');
     assert.ok(!page.links.some(link => link.href.includes('reset/?')));
   }
 });
 
-test('the links still work with analytics disabled', () => {
-  const page = visit(base + '?' + tags, { doNotTrack: '1' });
-  assert.equal(page.views.length, 0);
-  assert.ok(page.newsletter.endsWith(tags));
+test('privacy signals disable tracking without breaking newsletter attribution', () => {
+  for (const prefs of [{ doNotTrack: '1' }, { globalPrivacyControl: true }]) {
+    const page = visit(base + '?' + tags, prefs);
+    assert.equal(page.views.length, 0);
+    assert.deepEqual(page.handlers, {});
+    assert.ok(page.newsletter.endsWith(tags));
+  }
+});
+
+test('one clean view and one event per link activation, including middle clicks', () => {
+  const page = visit(base + 'reset/?secret=private#private', {}, 'https://www.linkedin.com/private?who=private');
+  const link = {
+    matches: selector => selector === 'a', dataset: { link: 'Newsletter' },
+    closest: () => null, href: 'https://example.org/private',
+  };
+  page.click(link);
+  page.click(link, 'auxclick', 1);
+  page.click(link, 'auxclick', 2);
+  assert.deepEqual(page.views.map(v => v.name), [undefined, 'Link clicked', 'Link clicked']);
+  assert.equal(page.views[1].data.link, 'Newsletter');
+  for (const v of page.views) {
+    assert.equal(v.url, '/reset/');
+    assert.equal(v.referrer, 'https://www.linkedin.com/');
+    assert.ok(!JSON.stringify(v).includes('private'));
+  }
+});
+
+test('unknown referral domains and lookalike subdomains stay private', () => {
+  for (const referrer of ['https://personal.example.org/', 'https://private.linkedin.com/', 'https://github.com.example.org/']) {
+    assert.equal(visit(base, {}, referrer).views[0].referrer, '');
+  }
+});
+
+test('only explicit changes and openings count as reader choices', () => {
+  const page = visit(base + '?' + tags + '&private=1#clear');
+  const button = {
+    matches: () => false, closest: () => null, dataset: { view: 'map' },
+    getAttribute: () => 'false',
+  };
+  page.click(button);
+  page.click({ ...button, getAttribute: () => 'true' });
+  const entry = {
+    dataset: { point: '22,66' }, open: false,
+    querySelector: () => ({ textContent: 'James Clear' }),
+    parentElement: { querySelector: () => ({ getAttribute: () => 'Open Annual Reviews by James Clear' }) },
+    closest: selector => selector === '.more' ? null : { id: 'annual' },
+  };
+  const summary = {
+    matches: selector => selector === 'summary', closest: () => null, dataset: {}, parentElement: entry,
+  };
+  page.click(summary);
+  entry.open = true;
+  page.click(summary);
+  page.click({
+    matches: selector => selector === 'a', dataset: {},
+    closest: selector => selector === '.entry' ? { querySelector: () => entry } : null,
+  });
+  assert.deepEqual(page.views.map(v => v.name), [undefined, 'View changed', 'Guide selected', 'Guide link clicked']);
+  assert.equal(page.views[1].data.view, 'map');
+  assert.equal(page.views[2].data.guide, 'Annual Reviews by James Clear');
+  assert.equal(page.views[2].data.author, 'James Clear');
+  assert.equal(page.views[3].data.from, 'row');
+  assert.ok(page.views.every(v => v.url === '/?' + tags));
+});
+
+test('the map separates a guide choice from the link to the selected resource', () => {
+  const page = visit(base);
+  const entries = {
+    abdaal: ['Annual questions by Ali Abdaal', 'annual'],
+    priorities: ['Ali Abdaal’s Quarterly reflection', 'quarterly'],
+  };
+  let selected = 'abdaal';
+  page.document.querySelector = () => ({ dataset: { id: selected } });
+  page.document.getElementById = id => ({
+    querySelector: () => ({ textContent: 'Ali Abdaal' }),
+    parentElement: { querySelector: () => ({ getAttribute: () => 'Open ' + entries[id][0] }) },
+    closest: selector => selector === '.more' ? null : { id: entries[id][1] },
+  });
+  const cta = { matches: selector => selector === 'a', closest: () => true, dataset: {} };
+  page.click(cta);
+  selected = 'priorities';
+  page.click({ matches: () => false, closest: () => true, dataset: { id: selected } });
+  page.click(cta);
+  assert.deepEqual(page.views.map(v => v.name), [undefined, 'Guide link clicked', 'Guide selected', 'Guide link clicked']);
+  assert.equal(page.views[1].data.guide, entries.abdaal[0]);
+  assert.equal(page.views[3].data.guide, entries.priorities[0]);
+  assert.equal(page.views[3].data.collection, 'quarterly');
+  assert.equal(page.views[3].data.from, 'map');
 });

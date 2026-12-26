@@ -18,6 +18,7 @@ nav a:last-child{justify-self:end;font-weight:600}
 footer{border-top:1px solid var(--rule);flex-wrap:wrap;padding-block:25px}
 footer a,.social{display:flex;align-items:center;gap:9px}
 footer a{font-weight:600;text-decoration:none;min-height:44px}
+footer small{width:100%;text-align:center;font-size:13px}
 footer a:hover{text-decoration:underline}
 .signature{font:23px/1.2 var(--serif);gap:13px}
 .signature img{border-radius:50%}
