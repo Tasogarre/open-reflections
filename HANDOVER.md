@@ -35,7 +35,11 @@ In Umami, choose the existing Marcus Bearden website and filter **Hostname** to 
 - **Link clicked** covers named links such as the newsletter, social profiles, reset and supporting examples. Use `link` and `from` to tell them apart. Newsletter registrations are counted separately.
 - **Collection changed**, **View changed**, **Map group changed** and **More guides opened** show how people explore the choices.
 
-Respect Do Not Track and Global Privacy Control. Keep labels in the published HTML. Leave answers, personal identifiers, recordings, link destinations, fragments and arbitrary query strings out of the analytics. Only recognised public referrers and the LinkedIn launch tags go with the page address. Unknown referrers are left blank.
+Respect Do Not Track and Global Privacy Control. Keep labels in the published HTML. Leave answers, personal identifiers, recordings, link destinations, fragments and arbitrary query strings out of the analytics. Only recognised public referrers and the campaign tags below go with the page address. Unknown referrers are left blank.
+
+## Sharing with friends
+
+Share [the friends link](https://reflections.marcusbearden.com/?utm_campaign=friends). In Umami, filter **UTM Campaign** to `friends` to see visits and clicks from that link. The tag follows the guide, reset and newsletter invitation. It identifies the link, so visits from forwarded copies count too. There’s no separate count of friends who sign up.
 
 ## LinkedIn launch link
 

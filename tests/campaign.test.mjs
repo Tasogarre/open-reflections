@@ -35,29 +35,32 @@ function visit(href, navigator = {}, referrer = '') {
   return { document, links, views, handlers, click, newsletter: links.find(link => link.href.includes('?via=')).href };
 }
 
-test('only launch tags follow the guide, reset and return link, preserving the anchor', () => {
-  const guide = visit(base + '?' + tags + '&extra=private#annual');
-  assert.equal(guide.views.length, 1);
-  assert.equal(guide.views[0].url, '/?' + tags);
-  assert.equal(guide.views[0].referrer, '');
-  assert.equal(guide.newsletter, 'https://www.marcusbearden.com/newsletter/?via=open-reflections-guide&' + tags);
-  const resets = guide.links.filter(link => link.getAttribute('href') === 'reset/index.html');
-  assert.ok(resets.length);
-  for (const link of resets) assert.equal(link.href, base + 'reset/?' + tags);
-  const reset = visit(resets[0].href);
-  assert.equal(reset.views[0].url, '/reset/?' + tags);
-  assert.equal(reset.newsletter, 'https://www.marcusbearden.com/newsletter/?via=open-reflections-reset&' + tags);
-  assert.ok(reset.links.some(link => link.href === base + '?' + tags + '#compass'));
-  for (const link of [...guide.links, ...reset.links]) {
-    if (link.getAttribute('href').startsWith('https://') && !link.href.includes('?via=')) {
-      assert.equal(link.href, new URL(link.getAttribute('href')).href);
+for (const campaign of [tags, 'utm_campaign=friends']) {
+  test(`${campaign} follows the guide, reset and return link, preserving the anchor`, () => {
+    const guide = visit(base + '?' + campaign + '&extra=private#annual');
+    assert.equal(guide.views.length, 1);
+    assert.equal(guide.views[0].url, '/?' + campaign);
+    assert.equal(guide.views[0].referrer, '');
+    assert.equal(guide.newsletter, 'https://www.marcusbearden.com/newsletter/?via=open-reflections-guide&' + campaign);
+    const resets = guide.links.filter(link => link.getAttribute('href') === 'reset/index.html');
+    assert.ok(resets.length);
+    for (const link of resets) assert.equal(link.href, base + 'reset/?' + campaign);
+    const reset = visit(resets[0].href);
+    assert.equal(reset.views[0].url, '/reset/?' + campaign);
+    assert.equal(reset.newsletter, 'https://www.marcusbearden.com/newsletter/?via=open-reflections-reset&' + campaign);
+    assert.ok(reset.links.some(link => link.href === base + '?' + campaign + '#compass'));
+    for (const link of [...guide.links, ...reset.links]) {
+      if (link.getAttribute('href').startsWith('https://') && !link.href.includes('?via=')) {
+        assert.equal(link.href, new URL(link.getAttribute('href')).href);
+      }
     }
-  }
-});
+  });
+}
 
 test('unrelated, incomplete, ambiguous and local visits stay untagged', () => {
   for (const url of [base, base + '?utm_source=linkedin', base + '?' + tags.replace('linkedin', 'other'),
-    base + '?' + tags + '&utm_source=linkedin', 'https://example.org/?' + tags]) {
+    base + '?' + tags + '&utm_source=linkedin', base + '?utm_campaign=friends&utm_source=linkedin',
+    base + '?utm_campaign=friends&utm_campaign=friends', base + '?utm_campaign=someone', 'https://example.org/?' + tags]) {
     const page = visit(url);
     if (url.startsWith(base)) {
       assert.deepEqual(page.views.map(view => view.url), ['/']);
