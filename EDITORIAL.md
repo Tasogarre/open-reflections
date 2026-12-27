@@ -10,6 +10,16 @@ We recommend a guide when it helps a reader do something the other guides don’
 
 For example, Tim Ferriss helps you decide what to put back in your diary. That’s harder if you rarely use a calendar. Ali Abdaal lets you follow a single lesson, which can leave much of the year unexplored.
 
+## What counts as an annual review?
+
+An **annual review** asks you to look across the year, recall what happened and make sense of it. The subject can be as narrow as one relationship. A realisation, a decision or a record worth returning to is enough. Planning next year is optional.
+
+One question can do the job. Here’s one of ours. “Looking back through this year’s diary, which commitments repeatedly turned out to be worth the time you gave them?” The reader has a year to look across, examples to compare and a judgement to make.
+
+A **reflection prompt** can stand alone. Remembering one Wednesday dinner might be all you want to do. Looking across the year to work out why those dinners kept happening or stopped would make it a review.
+
+A **reset** helps you decide what to do next. That’s where we put standalone prompts, with a link to the original idea. If we turn someone’s idea into an exercise, say which steps we added.
+
 ## Choosing a guide
 
 Start with the reader’s situation. Give them a free way to complete the exercise and keep their answers. Say upfront if they’ll need an account, a particular format or time to prepare.
@@ -35,7 +45,7 @@ Write in plain British English. Preserve official titles, names and quoted spell
 
 **Author note.** One or two sentences on the creator's contribution, with a first-party profile and the original work. Mention a relevant influence or adaptation. Omit generic biography, audience counts, endorsements and borrowed praise.
 
-**Claims.** Distinguish the creator's account, our observation and editorial judgement. Use “No estimate” if the author gives no timing. Label sensitive topics concretely, such as bereavement or money. Keep praise specific. Avoid ratings, urgency, diagnoses and promises of change.
+**Claims.** Distinguish the creator's account, our observation and editorial judgement. Give the author’s estimate for the version it covers. If there isn’t one, show the work involved, such as going through a diary or answering 40 questions. Keep reading or listening time separate from writing time. Label any time we suggest and say what it includes. A ten-minute starting point is a place to pause. Never promise a finishing time. Label sensitive topics concretely, such as bereavement or money. Keep praise specific. Avoid ratings, urgency, diagnoses and promises of change.
 
 ## Source ledger and permissions
 

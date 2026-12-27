@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Product specification · 23 December 2026
+Product specification · 27 December 2026
 
 [Editorial standard](EDITORIAL.md) · [Worked entry](PILOT.md) · [Design brief](DESIGN.md) · [README concept](README-concept.html)
 
@@ -25,6 +25,10 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 **Help the reader choose first.** Open the README with recognisable situations and a direct way to start. Someone working independently should be able to choose and begin before reaching the optional agent walkthrough.
 
 **Give each guide a reason to be here.** Explain what it helps someone do, its limits and how to use it for free. The [editorial standard](EDITORIAL.md) explains how to choose between similar guides.
+
+**Show the work before the click.** Start with the three annual questions in List. Offer two guides for each, with two more under More. Use the same entries on the Map. Show what to bring or how much work to expect beside the author’s name. Keep sensitive subjects visible. A longer exercise doesn’t tell us how much someone will get out of it.
+
+**Give a single question a home.** A question that helps someone review the whole year can earn a place in the list. Put other standalone prompts in the [reset](site/reset/index.html#one-question). See [what counts as an annual review](EDITORIAL.md#what-counts-as-an-annual-review).
 
 ## The first five minutes
 
@@ -70,7 +74,7 @@ Keep the reviewed Markdown and its structured metadata together. Generate the JS
 | --- | --- |
 | Identity | Stable method ID, immutable edition ID, title, cadence, author IDs, language and original URL. Use a dated observation for an undated source. |
 | Selection | Reader intent, activity, outcome, reason to skip, nearest alternative, preparation and topics raised. Tag only what changes the choice. |
-| Access | Free route URL, source date, format, optional costs, sign-up, source language, alternative formats, time and basis. Give the author’s estimate when available. |
+| Access | Free route URL, source date, format, optional costs, sign-up, source language, alternative formats, time and basis. Keep the author’s estimate separate from any time we suggest for getting started or following through. |
 | Agent | Support level, workflow path, original or adapted prompts, permitted material and stopping point. Each workflow must match its edition. |
 | Evidence | Source access date, source locators, explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
 
