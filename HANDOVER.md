@@ -4,7 +4,7 @@
 
 ## Current state
 
-Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The annual list and map each have two sets of six guides. Keep 10Q in the README until closer to the next round. Couples and quarterly reviews have their own views. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how we choose guides.
+Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The annual list and map each have two sets of six guides. Keep 10Q in the README until closer to the next round. Couples and quarterly reviews have their own views. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how I choose guides.
 
 | Read | Use it for |
 | --- | --- |
@@ -26,9 +26,9 @@ Start with [the guide](site/index.html) or [the year-end reset](site/reset/index
 
 Choose a guide for the reader’s situation and explain the trade-off. Human testing and scores aren’t prerequisites for recommending or publishing a method. Ask Marcus to confirm any proposed test or check before building it.
 
-Keep List first. Under “What mattered most?”, Ali Abdaal helps you pick out one lesson and Anne-Laure Le Cunff covers nine areas of life. Name YearCompass in the closed More summary and keep it in the couples list. The [reset](site/reset/index.html#one-question) credits Sam Harris separately from our Wednesday question.
+Keep List first. Under “What mattered most?”, Ali Abdaal helps you pick out one lesson and Anne-Laure Le Cunff covers nine areas of life. Name YearCompass in the closed More summary and keep it in the couples list. The [reset](site/reset/index.html#one-question) credits Sam Harris separately from my Wednesday question.
 
-Keep the time you suggest distinct from the author’s estimate. We allow 60–90 minutes for Tim Ferriss so there’s room to agree dates with other people. [Ferriss gives 30–60 minutes](https://tim.blog/2025/12/26/past-year-review/). Our ten-minute start with James Clear is a suggestion for when to pause.
+Keep the time you suggest distinct from the author’s estimate. I’d allow 60–90 minutes for Tim Ferriss so there’s room to agree dates with other people. [Ferriss gives 30–60 minutes](https://tim.blog/2025/12/26/past-year-review/). The ten-minute suggestion for James Clear is a place to pause if you’re short of time.
 
 ## Reading the site figures
 
