@@ -14,7 +14,7 @@ These three examples show how the starting point changes what you remember. The 
 
 Clear organises his annual reviews around three questions. He looks at the parts of the year that went well, the ones that disappointed him and the direction he wants to take next. His [2013 review](https://jamesclear.com/2013-annual-review) follows that structure and credits Chris Guillebeau. His [2019 review](https://jamesclear.com/2019-annual-review) ends with what he learnt.
 
-A useful place to begin is a specific day. If you write “I made more time for friends”, add a detail that lets you picture it. Whose kitchen were you in? What did you do that made it possible to be there?
+I’d start with a specific day. If you write “I made more time for friends”, add a detail that lets you picture it. Whose kitchen were you in? What did you do that made it possible to be there?
 
 You can finish with three short paragraphs. Keep one detail you’d like to remember even if it never becomes a goal.
 
@@ -32,7 +32,7 @@ You supply the memories. If you’re trying to piece together a year that went b
 
 Keep the original open and ask your agent to take notes one question at a time. Ask it to keep the details you supplied and check with you before turning an idea into a commitment.
 
-The three-part format is Clear’s. The memory prompt, suggested length, agent instructions and example are ours. The original is free to read. Clear gives no completion time on the overview page. [Author profile](https://jamesclear.com/about) · [Annual Reviews](https://jamesclear.com/annual-review)
+The three-part format is Clear’s. I’ve added the memory prompt, suggested length, agent instructions and fictional example. The original is free to read. Clear gives no completion time on the overview page. [Author profile](https://jamesclear.com/about) · [Annual Reviews](https://jamesclear.com/annual-review)
 
 ## Editor’s notes on the example
 
@@ -51,7 +51,7 @@ If you already remember the Wednesday dinners, Clear’s three questions give yo
 
 [Steph Ango](https://stephango.com/) · [40 questions to ask yourself every year](https://stephango.com/40-questions) · [Original Markdown collection](https://github.com/kepano/40-questions)
 
-Ango returns to a stable set of questions. An ordinary detail like a favourite meal can sit alongside a major life event. He describes working through them over roughly a week. That is his own rhythm. Some questions touch on bereavement, illness and money.
+Ango returns to a stable set of questions. An ordinary detail like a favourite meal can sit alongside a major life event. He says it usually takes him about a week to answer them all. Some questions touch on bereavement, illness and money.
 
 **Editorial question.** How should a reader who changes the list compare years fairly? Keep a record of which questions changed. Credit Ango’s stated inspiration, a list shared by coppermoss on [Ask MetaFilter](https://ask.metafilter.com/254216/What-are-your-tools-and-rituals-for-reflecting-on-the-past-year). Verify redistribution terms for the specific language version before considering embedded questions.
 

@@ -8,7 +8,7 @@ Product specification · 27 December 2026
 
 ## Product purpose
 
-Help someone choose a way to review their year, finish it in their own words and return to what they wrote. A reader can start with a blank document. An agent can help them choose, interview them one question at a time and compare the results when invited.
+Help someone choose a way to review their year, finish it in their own words and return to what they wrote. A reader can start with a blank document. Readers who want help can open a private copy with their own agent. The site itself doesn’t run an interview or store answers.
 
 ## Platform
 
@@ -18,7 +18,7 @@ The website helps you choose a guide or read a short year-end reset. It has no a
 
 The first reader has just found the collection and wants to know where to start. The second has a preferred agent and wants to pick up a conversation weeks later. The third is a creator or contributor checking how their method is represented. All three should be able to trace every recommendation to its source.
 
-Our editorial judgement should save readers the work of opening ten workbooks. The enduring benefit of the template is independent answers across methods, followed by a deliberate comparison that keeps the original wording intact.
+You should be able to pick a guide without opening ten workbooks. If you try two, the template gives you a place to keep both sets of answers. You decide whether to compare them.
 
 ## Launch decisions
 
@@ -40,7 +40,7 @@ Our editorial judgement should save readers the work of opening ten workbooks. T
 
 ## Proposed catalogue
 
-| Capability | What ships | What the reader can do |
+| Capability | What’s planned | What the reader can do |
 | --- | --- | --- |
 | Choose | Short README, browsable catalogue, full entries and author pages | A new reader can choose a guide, explain a limitation and reach the original in two clicks |
 | Start | A direct link to the free method, with optional agent support labelled by level | A reader can finish the review and keep their answers without payment, GitHub setup or an agent |
