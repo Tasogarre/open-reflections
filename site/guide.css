@@ -48,6 +48,7 @@ button{color:inherit;border:none;font:600 14px/1.2 Jakarta,Arial,sans-serif;curs
 #question i,#pair-question i{color:var(--rust)}
 .ready #guides [data-collection]>h3{display:none}
 .hero-pair{display:block;width:fit-content;margin:12px auto;padding:6px 12px;font-size:14px;font-weight:600;background:#fbf8f2ed;border-radius:8px}
+.quick-start{font-size:15px;margin:0 0 22px;color:var(--muted);text-wrap:pretty}
 .pair-intro{max-width:700px;margin:0 0 25px}
 .more{border-top:1px solid var(--rule)}
 .more>summary{padding:13px 0 15px 27px;font-weight:500;font-size:14px;color:var(--green)}
@@ -113,6 +114,9 @@ aside p{max-width:560px;margin:20px auto 26px}
 .essay h1{font-size:clamp(48px,7vw,80px);margin-top:22px}
 .essay>h2{font-size:clamp(30px,4vw,38px);margin-top:48px}
 .essay h2 span{color:var(--rust);font-size:.7em;margin-right:8px}
+#one-question{margin:32px 0;padding:4px 0 4px 22px;border-left:2px solid var(--rust);scroll-margin-top:24px}
+#one-question p{margin:12px 0 0}
+#one-question em{display:block;margin-top:12px;font:italic 28px/1.24 var(--serif);text-wrap:pretty}
 .end{font:30px/1.28 var(--serif);border-top:1px solid var(--rule);padding-top:32px}
 @media(max-width:860px){
   #map{display:block}

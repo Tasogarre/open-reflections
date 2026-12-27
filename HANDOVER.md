@@ -1,6 +1,6 @@
 # Open Reflections · Project handover
 
-23 December 2026 · Public development · [Start here](README.md)
+27 December 2026 · Public development · [Start here](README.md)
 
 ## Current state
 
@@ -26,12 +26,16 @@ Start with [the guide](site/index.html) or [the year-end reset](site/reset/index
 
 Choose a guide for the reader’s situation and explain the trade-off. Human testing and scores aren’t prerequisites for recommending or publishing a method. Ask Marcus to confirm any proposed test or check before building it.
 
+Keep List first. Under “What mattered most?”, Ali Abdaal helps you pick out one lesson and Anne-Laure Le Cunff covers nine areas of life. Name YearCompass in the closed More summary and keep it in the couples list. The [reset](site/reset/index.html#one-question) credits Sam Harris separately from our Wednesday question.
+
+Keep the time you suggest distinct from the author’s estimate. We allow 60–90 minutes for Tim Ferriss so there’s room to agree dates with other people. [Ferriss gives 30–60 minutes](https://tim.blog/2025/12/26/past-year-review/). Our ten-minute start with James Clear is a suggestion for when to pause.
+
 ## Reading the site figures
 
 In Umami, choose the existing Marcus Bearden website and filter **Hostname** to `reflections.marcusbearden.com`. The guide and reset each count one view on load. Use **Journey** to see the routes readers take. In **Events**, look for these actions.
 
 - **Guide selected** counts a reader opening details in the list or picking a point on the map. The map’s default selection doesn’t count.
-- **Guide link clicked** counts clicks through to the original. Compare `guide`, `author`, `collection`, `group`, `view` and `from` to see which route readers chose. A click can’t tell us whether someone finished a review.
+- **Guide link clicked** counts clicks through to the original. Compare `guide`, `author`, `collection`, `group`, `view` and `from` to see which route readers chose. A click can’t tell us whether someone finished a review. Readers choose to open the map, so a higher click count for the default list alone can’t tell us which layout they prefer.
 - **Link clicked** covers named links such as the newsletter, social profiles, reset and supporting examples. Use `link` and `from` to tell them apart. Newsletter registrations are counted separately.
 - **Collection changed**, **View changed**, **Map group changed** and **More guides opened** show how people explore the choices.
 
