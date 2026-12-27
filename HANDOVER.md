@@ -34,9 +34,9 @@ Keep the time you suggest distinct from the author’s estimate. We allow 60–9
 
 In Umami, choose the existing Marcus Bearden website and filter **Hostname** to `reflections.marcusbearden.com`. The guide and reset each count one view on load. Use **Journey** to see the routes readers take. In **Events**, look for these actions.
 
-- **Guide selected** counts a reader opening details in the list or picking a point on the map. The map’s default selection doesn’t count.
+- **Guide selected** counts a reader opening a guide by selecting its title in the list or picking a point on the map. Default selections and details opened by a link don’t count.
 - **Guide link clicked** counts clicks through to the original. Compare `guide`, `author`, `collection`, `group`, `view` and `from` to see which route readers chose. A click can’t tell us whether someone finished a review. Readers choose to open the map, so a higher click count for the default list alone can’t tell us which layout they prefer.
-- **Link clicked** covers named links such as the newsletter, social profiles, reset and supporting examples. Use `link` and `from` to tell them apart. Newsletter registrations are counted separately.
+- **Link clicked** covers named links such as the newsletter, social profiles, reset and supporting examples. The shortcut to James Clear counts once here as `Ten-minute start`. Use `link` and `from` to tell them apart. Newsletter registrations are counted separately.
 - **Collection changed**, **View changed**, **Map group changed** and **More guides opened** show how people explore the choices.
 
 Respect Do Not Track and Global Privacy Control. Keep labels in the published HTML. Leave answers, personal identifiers, recordings, link destinations, fragments and arbitrary query strings out of the analytics. Only recognised public referrers and the campaign tags below go with the page address. Unknown referrers are left blank.
