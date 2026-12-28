@@ -59,6 +59,8 @@ Run `node --test tests/campaign.test.mjs` for the offline examples.
 
 ## Updating the site
 
+Before a release, run `node --test tests/journey.test.mjs`. It serves `site/` on your own machine and clicks through it in a headless copy of Chrome, Chromium or Brave. It tries both switches, every name on the map, links to each guide, the keyboard, a phone-width window, what the analytics script would send and the page without JavaScript. It takes under a minute and nothing leaves your machine. Set `CHROME_PATH` if your browser lives somewhere else. The test is skipped when it can’t find one. A phone-width window isn’t a phone, so try a real one after a layout change.
+
 Only publish the contents of `site/`. Keep source links, dates, estimates and warnings together in the HTML. Each row has a permanent ID and its map position in the `data-point` attribute. Each section says what it covers in `data-when` and `data-with`. Keep the comparison available without JavaScript. Never publish the whole checkout.
 
 For a new contributor, start with the pilot and send a pull request focused on one editorial claim or one usability improvement. Please use fictional material throughout.
