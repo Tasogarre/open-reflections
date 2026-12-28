@@ -16,6 +16,10 @@ An **annual review** asks you to look across the year, recall what happened and 
 
 One question can do the job. Here’s an example from Open Reflections. “Looking back through this year’s diary, which commitments repeatedly turned out to be worth the time you gave them?” The reader has a year to look across, examples to compare and a judgement to make.
 
+A **plan** looks ahead at a year you haven’t lived yet. It earns a place when you come away with something to return to, such as a story, a theme or a list of projects. Keep plans under their own question so nobody opens one expecting a review.
+
+Year and quarter describe the stretch of time a guide covers. Most guides can start on any date. A birthday works as well as December.
+
 A **reflection prompt** can stand alone. Remembering one Wednesday dinner might be all you want to do. Looking across the year to work out why those dinners kept happening or stopped would make it a review.
 
 A **reset** helps you decide what to do next. I’ve put standalone prompts in the reset, with links to the original ideas. If you turn someone’s idea into an exercise, say which steps you added.
@@ -24,7 +28,7 @@ A **reset** helps you decide what to do next. I’ve put standalone prompts in t
 
 Start with the reader’s situation. Give them a free way to complete the exercise and keep their answers. Say upfront if they’ll need an account, a particular format or time to prepare.
 
-Link to the author’s original work and identify the edition. Credit earlier influences and translations where relevant. Explain the approach in your own words. Make it clear which suggestions you’ve added. Only describe personal experience when it actually happened.
+Link to the author’s original work and identify the edition. When someone shares an approach in a comment, ask before listing it, credit them and link to the comment. Credit earlier influences and translations where relevant. Explain the approach in your own words. Make it clear which suggestions you’ve added. Only describe personal experience when it actually happened.
 
 If a guide changes, update the existing entry unless the new approach gives readers a genuinely different choice. Correct or remove links that no longer lead to a complete free route.
 

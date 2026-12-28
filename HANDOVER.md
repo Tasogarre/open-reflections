@@ -1,10 +1,10 @@
 # Open Reflections · Project handover
 
-27 December 2026 · Public development · [Start here](README.md)
+28 December 2026 · Public development · [Start here](README.md)
 
 ## Current state
 
-Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). The annual list and map each have two sets of six guides. Keep 10Q in the README until closer to the next round. Couples and quarterly reviews have their own views. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how I choose guides.
+Start with [the guide](site/index.html) or [the year-end reset](site/reset/index.html). Readers choose Year or Quarter, then Just me or Together. The annual list has four questions. Its map shows eight guides under Start here and six under More guides. There’s no quarterly guide for two yet, so that view asks for suggestions. Keep 10Q in the README until closer to the next round. The website collects no writing. The GitHub template is optional. See [what a listing means](EDITORIAL.md#what-a-listing-means) for how I choose guides.
 
 | Read | Use it for |
 | --- | --- |
@@ -28,6 +28,8 @@ Choose a guide for the reader’s situation and explain the trade-off. Human tes
 
 Keep List first. Under “What mattered most?”, Ali Abdaal helps you pick out one lesson and Anne-Laure Le Cunff covers nine areas of life. Name YearCompass in the closed More summary and keep it in the couples list. The [reset](site/reset/index.html#one-question) credits Sam Harris separately from my Wednesday question.
 
+“What do I want next year to be?” holds the two guides that look ahead. Russ Hall shared his approach in [a comment on LinkedIn](https://lnkd.in/p/d4QSqtv8) and agreed to be credited. CGP Grey’s theme is the lighter choice beside it.
+
 Keep the time you suggest distinct from the author’s estimate. I’d allow 60–90 minutes for Tim Ferriss so there’s room to agree dates with other people. [Ferriss gives 30–60 minutes](https://tim.blog/2025/12/26/past-year-review/). The ten-minute suggestion for James Clear is a place to pause if you’re short of time.
 
 ## Reading the site figures
@@ -37,7 +39,7 @@ In Umami, choose the existing Marcus Bearden website and filter **Hostname** to 
 - **Guide selected** counts a reader opening a guide by selecting its title in the list or picking a point on the map. Default selections and details opened by a link don’t count.
 - **Guide link clicked** counts clicks through to the original. Compare `guide`, `author`, `collection`, `group`, `view` and `from` to see which route readers chose. A click can’t tell us whether someone finished a review. Readers choose to open the map, so a higher click count for the default list alone can’t tell us which layout they prefer.
 - **Link clicked** covers named links such as the newsletter, social profiles, reset and supporting examples. The shortcut to James Clear counts once here as `Ten-minute start`. Use `link` and `from` to tell them apart. Newsletter registrations are counted separately.
-- **Collection changed**, **View changed**, **Map group changed** and **More guides opened** show how people explore the choices.
+- **Collection changed**, **View changed**, **Map group changed** and **More guides opened** show how people explore the choices. Collection changed reports where the reader lands after choosing When or With. The values are `annual`, `couples`, `quarterly` and `quarterly-couples`. The last one tells you how often couples go looking for a quarterly guide.
 
 Respect Do Not Track and Global Privacy Control. Keep labels in the published HTML. Leave answers, personal identifiers, recordings, link destinations, fragments and arbitrary query strings out of the analytics. Only recognised public referrers and the campaign tags below go with the page address. Unknown referrers are left blank.
 
@@ -57,6 +59,6 @@ Run `node --test tests/campaign.test.mjs` for the offline examples.
 
 ## Updating the site
 
-Only publish the contents of `site/`. Keep source links, dates, estimates and warnings together in the HTML. Each row has a permanent ID and its map position in the `data-point` attribute. Keep the comparison available without JavaScript. Never publish the whole checkout.
+Only publish the contents of `site/`. Keep source links, dates, estimates and warnings together in the HTML. Each row has a permanent ID and its map position in the `data-point` attribute. Each section says what it covers in `data-when` and `data-with`. Keep the comparison available without JavaScript. Never publish the whole checkout.
 
 For a new contributor, start with the pilot and send a pull request focused on one editorial claim or one usability improvement. Please use fictional material throughout.

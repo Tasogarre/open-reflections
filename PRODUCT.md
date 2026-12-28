@@ -2,7 +2,7 @@
 
 <!-- impeccable:product-schema 1 -->
 
-Product specification · 27 December 2026
+Product specification · 28 December 2026
 
 [Editorial standard](EDITORIAL.md) · [Worked entry](PILOT.md) · [Design brief](DESIGN.md) · [README concept](README-concept.html)
 
@@ -26,7 +26,9 @@ You should be able to pick a guide without opening ten workbooks. If you try two
 
 **Give each guide a reason to be here.** Explain what it helps someone do, its limits and how to use it for free. The [editorial standard](EDITORIAL.md) explains how to choose between similar guides.
 
-**Show the work before the click.** Start with the three annual questions in List. Offer two guides for each, with two more under More. Use the same entries on the Map. Show what to bring or how much work to expect beside the author’s name. Keep sensitive subjects visible. A longer exercise doesn’t tell us how much someone will get out of it.
+**Show the work before the click.** Start with the four annual questions in List. Offer two guides for each. The first three have two more under More. Use the same entries on the Map. Show what to bring or how much work to expect beside the author’s name. Keep sensitive subjects visible. A longer exercise doesn’t tell us how much someone will get out of it.
+
+**Sort by when and with whom.** A reader picks a year or a quarter, then whether they’re working alone or together. Year and quarter describe the stretch of time a guide covers. Most guides can start on any date, so a birthday works as well as December. Add month or week once each has two guides worth listing.
 
 **Give a single question a home.** A question that helps someone review the whole year can earn a place in the list. Put other standalone prompts in the [reset](site/reset/index.html#one-question). See [what counts as an annual review](EDITORIAL.md#what-counts-as-an-annual-review).
 
@@ -48,7 +50,7 @@ You should be able to pick a guide without opening ten workbooks. If you try two
 | Compare | Optional reconciliation of selected reviews, then a short annual summary | Conclusions link back to their supporting notes and disputed points stay open |
 | Return | A year index, optional quarterly notes, commitments and year-on-year comparisons | The next review starts independently. The user controls any material carried forward |
 
-The site covers 14 distinct annual approaches and four quarterly reviews. Twelve annual guides work individually. The couples section adds two relationship guides and shows how to use YearCompass and Mel Robbins together. The README also includes Reboot’s 10Q, which runs during the Jewish High Holidays. [Steve Schlafman’s March check-in](https://reflect.steveschlafman.com/#goals) belongs to his annual guide. A quarterly review stands on its own. Use quarterly notes for context only on request.
+The site covers 16 distinct annual approaches and four quarterly reviews. Fourteen annual guides work individually. Two of them look ahead under “What do I want next year to be?”. There’s no quarterly guide for two yet. The couples section adds two relationship guides and shows how to use YearCompass and Mel Robbins together. The README also includes Reboot’s 10Q, which runs during the Jewish High Holidays. [Steve Schlafman’s March check-in](https://reflect.steveschlafman.com/#goals) belongs to his annual guide. A quarterly review stands on its own. Use quarterly notes for context only on request.
 
 ## Proposed repository layout
 
@@ -57,12 +59,12 @@ A **method** is the repeatable approach. An **edition** identifies the exact ver
 | Path in a clean public repository | Responsibility |
 | --- | --- |
 | `README.md`, `AGENTS.md`, `CLAUDE.md` | Reader entry point, portable session rules and a short pointer for other agents |
-| `catalogue/annual/<method>/<edition>.md` | One reviewed edition, structured facts and original editorial prose |
+| `catalogue/<method>/<edition>.md` | One reviewed edition, structured facts and original editorial prose. Cadence is a field, since one method can serve a month and a quarter |
 | `authors/<id>.md`, `catalogue/index.json` | Credited people or organisations and a generated discovery index |
 | `workflows/`, `templates/` | Discovery, interviewing, resuming, comparing and blank private records |
 | `examples/`, `CONTRIBUTING.md`, `LICENSE` | Clearly fictional examples, nominations, corrections and scope of reuse |
 
-A private copy creates `journal/<year>/annual/<method>/<run>/` only when a person starts. The run records edition, date, source, adaptation, progress, reflection and insights. A second attempt creates a new run. Personal free writing uses its own method ID. Year-level files cover quarters, reconciliation and summary. The private journal also holds longitudinal notes. The year means the year reviewed, even when the exercise looks forward.
+A private copy creates `journal/<year>/<period>/<method>/<run>/` only when a person starts. The period is `annual` or `q1` to `q4`. The run records edition, date, source, adaptation, progress, reflection and insights. A second attempt creates a new run. Personal free writing uses its own method ID. Year-level files cover quarters, reconciliation and summary. The private journal also holds longitudinal notes. The year means the year reviewed, even when the exercise looks forward. A plan with nothing to review uses the year it plans.
 
 Keep public history limited to deliberately authored files. Use fictional examples throughout. Keep journals ignored by Git by default. Explain how to back up private notes and separately opt into versioning them in a verified private copy. Keep private material out of issues, pull requests, logs, screenshots, test fixtures and examples.
 
@@ -72,13 +74,15 @@ Keep the reviewed Markdown and its structured metadata together. Generate the JS
 
 | Group | Fields and constraints |
 | --- | --- |
-| Identity | Stable method ID, immutable edition ID, title, cadence, author IDs, language and original URL. Use a dated observation for an undated source. |
-| Selection | Reader intent, activity, outcome, reason to skip, nearest alternative, preparation and topics raised. Tag only what changes the choice. |
+| Identity | Stable method ID, immutable edition ID, title, cadence, author IDs, language and original URL. Cadence is `year` or `quarter` for now and names the stretch of time covered. Use a dated observation for an undated source. |
+| Selection | Reader intent, activity, outcome, reason to skip, nearest alternative, preparation and topics raised. Record who it’s for (`me` or `two`) and which way it looks (`back`, `ahead` or `both`). Tag only what changes the choice. |
 | Access | Free route URL, source date, format, optional costs, sign-up, source language, alternative formats, time and basis. Keep the author’s estimate separate from any time we suggest for getting started or following through. |
 | Agent | Support level, workflow path, original or adapted prompts, permitted material and stopping point. Each workflow must match its edition. |
-| Evidence | Source access date, source locators, explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
+| Evidence | Source access date, source locators, source type (a published guide or a comment its author agreed to share), explicit reuse basis, editorial state and replacement edition where relevant. Publish approved records only. |
 
 Use three support levels. **Guided** means an agent can guide the reader through the exercise with permitted prompts. **Companion** means the original stays open and the agent helps with pacing, notes or synthesis. **Original only** means the reader follows the publisher's experience. The agent can explain the choice and return later. Make any adaptation explicit.
+
+On the site today, each section carries `data-when` and `data-with`, and each row’s map position shows which way it looks.
 
 ## Agent behaviour
 

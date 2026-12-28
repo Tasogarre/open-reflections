@@ -1,14 +1,21 @@
 // Both the list and the map use the entries in the HTML.
 const byId = id => document.getElementById(id);
 const collections = [...document.querySelectorAll('[data-collection]')];
-const controls = [...document.querySelectorAll('[data-period],[data-view],[data-set]')];
+const controls = [...document.querySelectorAll('button[data-when],button[data-with],button[data-view],button[data-set]')];
 const selected = new Map();
-let period = 'annual';
+let when = 'year';
+let who = 'me';
 let view = 'list';
 let set = 'primary';
 
+// A year or a quarter, alone or together. Each pair has one section.
+function current() {
+  return collections.find(section => section.dataset.when === when && section.dataset.with === who);
+}
+
 function selectionKey() {
-  return period === 'annual' ? set : period;
+  const id = current().id;
+  return id === 'annual' ? set : id;
 }
 
 function choose(entry) {
@@ -28,8 +35,9 @@ function choose(entry) {
 }
 
 function plot() {
-  const entries = [...byId(period).querySelectorAll('details[data-point]')].filter(entry =>
-    period !== 'annual' || Boolean(entry.closest('.more')) === (set === 'more')
+  const section = current();
+  const entries = [...section.querySelectorAll('details[data-point]')].filter(entry =>
+    section.id !== 'annual' || Boolean(entry.closest('.more')) === (set === 'more')
   );
   const points = byId('points');
   points.replaceChildren();
@@ -49,19 +57,22 @@ function plot() {
 }
 
 function show() {
-  const map = view === 'map';
-  const state = {period, view, set};
+  const shown = current();
+  const empty = !shown.querySelector('details[data-point]');
+  const map = view === 'map' && !empty;
+  const state = {when, with: who, view, set};
   for (const control of controls) {
     const active = Object.keys(state).some(key => control.dataset[key] === state[key]);
     control.setAttribute('aria-pressed', active);
   }
-  for (const section of collections) section.hidden = section.id !== period;
+  for (const section of collections) section.hidden = section !== shown;
+  byId('layout').hidden = empty;
   byId('map').hidden = !map;
   byId('guides').hidden = map;
-  byId('map-scope').hidden = !map || period !== 'annual';
-  byId('question').hidden = period === 'couples';
-  byId('pair-question').hidden = period !== 'couples';
-  byId('list-note').hidden = map;
+  byId('map-scope').hidden = !map || shown.id !== 'annual';
+  byId('question').hidden = who === 'two';
+  byId('pair-question').hidden = who !== 'two';
+  byId('list-note').hidden = map || empty;
   if (map) plot();
 }
 
@@ -70,7 +81,8 @@ function followLink() {
   if (!target) return;
   const parent = target.closest('[data-collection]');
   if (parent) {
-    period = parent.id;
+    when = parent.dataset.when;
+    who = parent.dataset.with;
     view = 'list';
     const more = target.closest('.more');
     set = more ? 'more' : 'primary';
@@ -96,10 +108,11 @@ function followLink() {
 
 for (const control of controls) {
   control.onclick = () => {
-    period = control.dataset.period || period;
+    when = control.dataset.when || when;
+    who = control.dataset.with || who;
     view = control.dataset.view || view;
     set = control.dataset.set || set;
-    if (control.dataset.view === 'list' && period === 'annual') {
+    if (control.dataset.view === 'list' && current().id === 'annual') {
       for (const extra of byId('annual').querySelectorAll('.more')) extra.open = set === 'more';
     }
     show();

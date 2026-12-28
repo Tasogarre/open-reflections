@@ -65,6 +65,14 @@
 
 </details>
 
+### What do I want next year to be?
+
+**Write next year’s story, then work backwards**<br>
+[Russ Hall](https://lnkd.in/p/d4QSqtv8) · Pen and paper. Picture New Year’s Eve 2027 with the people who matter most to you. Write the story you’d tell them about your year and how it felt. List the projects that story depends on and give each a quarter to start and finish. Then plan the first 13 weeks, week by week.
+
+**Choose one theme for the year**<br>
+[CGP Grey](https://www.youtube.com/watch?v=NVGuFdX5guE) · Six-minute video · Nothing to write. Pick a word or phrase for the direction you’d like to head in, such as a year of reading. When a small decision comes up, ask which option fits your theme. Grey suggests a season if a year feels too long.
+
 ## Open your answers a year later
 
 [10Q by Reboot](https://www.doyou10q.com/how_it_works) emails one question a day for ten days during the Jewish High Holidays. You write online and decide what to share. Submit your answers to the vault before it closes and they’ll come back to you before the following Rosh Hashanah. [The next round starts on 1 October 2027](https://www.doyou10q.com/question).
