@@ -112,8 +112,14 @@
         send({ name: 'More guides opened', data: { topic: entry.dataset.topic } });
       }
     } else if (target.getAttribute('aria-pressed') === 'false') {
-      const { period, view, set } = target.dataset;
-      if (period) send({ name: 'Collection changed', data: { collection: period } });
+      const { when, with: who, view, set } = target.dataset;
+      if (when || who) {
+        // Report the collection the reader lands on, so earlier figures still compare.
+        const pressed = name => document.querySelector('button[data-' + name + '][aria-pressed="true"]').dataset[name];
+        const next = document.querySelector('[data-collection][data-when="' + (when || pressed('when')) +
+          '"][data-with="' + (who || pressed('with')) + '"]');
+        send({ name: 'Collection changed', data: { collection: next.id } });
+      }
       if (view) send({ name: 'View changed', data: { view } });
       if (set) send({ name: 'Map group changed', data: { group: set } });
     }

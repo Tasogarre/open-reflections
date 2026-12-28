@@ -34,12 +34,21 @@
 <main id="main">
 <section id="compass" aria-label="Choose a guide">
   <div class="toolbar" hidden>
-    <div class="switch" role="group" aria-label="Choose a collection">
-      <button data-period="annual" aria-pressed="true">Annual</button>
-      <button data-period="couples" aria-pressed="false">For couples</button>
-      <button data-period="quarterly" aria-pressed="false">Quarterly</button>
+    <div class="pick">
+      <span id="when-label">When</span>
+      <div class="switch" role="group" aria-labelledby="when-label">
+        <button data-when="year" aria-pressed="true">Year</button>
+        <button data-when="quarter" aria-pressed="false">Quarter</button>
+      </div>
     </div>
-    <div class="views" role="group" aria-label="Layout">
+    <div class="pick">
+      <span id="with-label">With</span>
+      <div class="switch" role="group" aria-labelledby="with-label">
+        <button data-with="me" aria-pressed="true">Just me</button>
+        <button data-with="two" aria-pressed="false">Together</button>
+      </div>
+    </div>
+    <div id="layout" class="views" role="group" aria-label="Layout">
       <button data-view="list" aria-pressed="true"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2 4h14M2 9h14M2 14h14"/></svg>List</button>
       <button data-view="map" aria-pressed="false"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1 9h16M9 1v16"/><circle cx="4" cy="4" r="2"/><circle cx="14" cy="13" r="2"/></svg>Map</button>
     </div>
@@ -63,7 +72,7 @@
     <small class="caption">Select a name for details. Positions reflect my reading of each guide.</small>
   </div>
   <div id="guides">
-  <section id="annual" data-collection>
+  <section id="annual" data-collection data-when="year" data-with="me">
     <h3>Annual guides</h3>
     <p class="quick-start">Only have ten minutes? I’d start with <a data-link="Ten-minute start" href="#clear">James Clear</a>. Jot down one example for each question and stop when the time’s up.</p>
     <div class="group">
@@ -219,8 +228,35 @@
         </details>
       </div>
     </div>
+    <div class="group">
+      <h4><span>04</span>What do I want next year to be?</h4>
+      <div>
+      <div class="entry">
+        <details id="hall" data-point="86,24" data-action="Read the comment ↗">
+          <summary><span class="choice">Write next year’s story, then work backwards</span><span class="author"><b>Russ Hall</b> · Pen and paper</span></summary>
+          <div class="explanation">
+            <p>Picture New Year’s Eve 2027 with the people who matter most to you. Write the story you’d tell them about your year and how it felt. Hall suggests writing it by hand.</p>
+            <p>List the projects that story depends on and give each a quarter to start and finish. Then plan the first 13 weeks, week by week.</p>
+            <a href="https://lnkd.in/p/d4QSqtv8">Russ Hall’s comment ↗</a> <small>LinkedIn · Dec 2026</small>
+          </div>
+        </details>
+        <a class="open" href="https://lnkd.in/p/d4QSqtv8" aria-label="Open Russ Hall’s comment on LinkedIn">Open ↗</a>
+      </div>
+      <div class="entry">
+        <details id="grey" data-point="88,64" data-action="Watch the video ↗">
+          <summary><span class="choice">Choose one theme for the year</span><span class="author"><b>CGP Grey</b> · Six-minute video · Nothing to write</span></summary>
+          <div class="explanation">
+            <p>Pick a word or phrase for the direction you’d like to head in, such as a year of reading. When a small decision comes up, ask which option fits your theme.</p>
+            <p>Grey suggests a season if a year feels too long. You won’t come away with a plan. For that, try <a data-link="Hall story" href="#hall">Russ Hall’s story</a>.</p>
+            <a href="https://www.youtube.com/watch?v=NVGuFdX5guE">You Need a Theme ↗</a> <small>26 Jan 2020 · Captions</small>
+          </div>
+        </details>
+        <a class="open" href="https://www.youtube.com/watch?v=NVGuFdX5guE" aria-label="Open You Need a Theme by CGP Grey">Open ↗</a>
+      </div>
+      </div>
+    </div>
   </section>
-  <section id="couples" data-collection>
+  <section id="couples" data-collection data-when="year" data-with="two">
     <h3>For couples</h3>
     <p class="pair-intro">You can spend an evening looking back on the same year and remember completely different things. Do you want to talk about your relationship or compare notes on your own lives?</p>
     <div class="group">
@@ -278,7 +314,7 @@
       </div>
     </div>
   </section>
-  <section id="quarterly" data-collection>
+  <section id="quarterly" data-collection data-when="quarter" data-with="me">
     <h3>Quarterly guides</h3>
     <div class="group">
       <h4><span>01</span>What changed this quarter?</h4>
@@ -331,6 +367,10 @@
       </div>
     </div>
   </section>
+  <section id="quarterly-couples" data-collection data-when="quarter" data-with="two">
+    <h3>Quarterly guides for couples</h3>
+    <p class="pair-intro">There isn’t a quarterly guide for two here yet. If you know a good one, <a data-link="Suggest a guide" href="https://github.com/Tasogarre/open-reflections/issues">tell me about it</a>. Until then, have a look at the <a data-link="Couples for the year" href="#couples">guides for the year</a>.</p>
+  </section>
   </div>
   <small class="caption" id="list-note">Select a title for more detail. Open takes you to the original. Times are the authors’ estimates unless I’ve given my own.</small>
 </section>
@@ -342,9 +382,9 @@
 <section class="notes">
   <h2>About Open Reflections</h2>
   <p>I built Open Reflections for myself. I’ve tried several different ways of reviewing my year and I usually come away with incredible clarity about what I want to do differently. I’m much better at doing the review than I am at taking my own advice.</p>
-  <p>I’ve included quarterly reviews so you can come back in March and see what’s changed. Some guides are specific to 2026/27 and others work every year. Each link takes you to the original. Open Reflections doesn’t collect your answers.</p>
+  <p>I’ve included quarterly reviews so you can come back in March and see what’s changed. Some guides are specific to 2026/27 and others work every year. Most of them work whenever you start, so a year can run from your birthday or the day you changed jobs. Each link takes you to the original. Open Reflections doesn’t collect your answers.</p>
   <p>Prefer to talk it through with an AI agent? <a data-link="Private copy" href="https://github.com/Tasogarre/open-reflections#using-an-agent">Use a private copy</a> and ask it to take you through one question at a time.</p>
-  <small>27 December 2026 · <a data-link="Correction" href="https://github.com/Tasogarre/open-reflections/issues">Suggest a correction</a></small>
+  <small>28 December 2026 · <a data-link="Correction" href="https://github.com/Tasogarre/open-reflections/issues">Suggest a correction</a></small>
 </section>
 <section class="notes newsletter" aria-labelledby="newsletter-heading">
   <h2 id="newsletter-heading">Borders and Balance</h2>

@@ -4,7 +4,7 @@
 
 ## The website
 
-Keep the winter landscape and the choice of a guide or a reset on the first screen. The list opens with three questions and two choices for each. More guides sit one click away. Couples can choose between talking about their relationship and reviewing their own years together. Each row links straight to the author and opens for more detail. The optional map shows how far each guide looks ahead and how much ground it covers. Positions are editorial judgements. The list works without JavaScript. The essay has its own page.
+Keep the winter landscape and the choice of a guide or a reset on the first screen. Readers choose a year or a quarter, then Just me or Together. The annual list opens with four questions and two choices for each. More guides sit one click away. Couples can choose between talking about their relationship and reviewing their own years together. Each row links straight to the author and opens for more detail. The optional map shows how far each guide looks ahead and how much ground it covers. Positions are editorial judgements. The list works without JavaScript. The essay has its own page.
 
 The footer uses Marcus Bearden’s profile illustration and the social icons from [his site](https://www.marcusbearden.com/).
 
